@@ -3,15 +3,104 @@
  "updated": "2026-12-26",
  "dates": "",
  "route": [],
- "rates": {"INR": 1},
+ "rates": {
+  "INR": 1
+ },
  "units": [
-  {"id": "dv", "name": "Divya & Vignesh", "people": ["Divya", "Vignesh"]},
-  {"id": "sr", "name": "Sahana & Ramu", "people": ["Sahana", "Ramu"]},
-  {"id": "srr", "name": "Sriram & Ramya", "people": ["Sriram", "Ramya"]},
-  {"id": "as", "name": "Adith & Sowmya", "people": ["Adith", "Sowmya"]},
-  {"id": "an", "name": "Akshu & Nitin", "people": ["Akshu", "Nitin"]},
-  {"id": "sa", "name": "Sathya", "people": ["Sathya"]}
+  {
+   "id": "dv",
+   "name": "Divya & Vignesh",
+   "people": [
+    "Divya",
+    "Vignesh"
+   ]
+  },
+  {
+   "id": "sr",
+   "name": "Sahana & Ramu",
+   "people": [
+    "Sahana",
+    "Ramu"
+   ]
+  },
+  {
+   "id": "srr",
+   "name": "Sriram & Ramya",
+   "people": [
+    "Sriram",
+    "Ramya"
+   ]
+  },
+  {
+   "id": "as",
+   "name": "Adith & Sowmya",
+   "people": [
+    "Adith",
+    "Sowmya"
+   ]
+  },
+  {
+   "id": "an",
+   "name": "Akshu & Nitin",
+   "people": [
+    "Akshu",
+    "Nitin"
+   ]
+  },
+  {
+   "id": "sa",
+   "name": "Sathya",
+   "people": [
+    "Sathya"
+   ]
+  }
  ],
  "expenses": [],
- "payments": []
+ "payments": [],
+ "categories": {
+  "Food & drinks": [
+   "Breakfast",
+   "Lunch",
+   "Dinner",
+   "Snacks & cafés",
+   "Water & groceries"
+  ],
+  "Alcohol": [
+   "Restaurants & bars",
+   "Bottles from shops"
+  ],
+  "Stay": [
+   "Hotels & villas",
+   "Extra charges"
+  ],
+  "Transport": [
+   "Van & driver",
+   "Tuk-tuk & taxi",
+   "Train & bus",
+   "Fuel, tolls & parking"
+  ],
+  "Activities": [
+   "Entry tickets",
+   "Safari",
+   "Tours & guides",
+   "Water sports"
+  ],
+  "Shopping": [
+   "Souvenirs",
+   "Tea & spices",
+   "Clothes"
+  ],
+  "Miscellaneous": [
+   "Tips",
+   "SIM & internet",
+   "Laundry",
+   "Medicines"
+  ]
+ },
+ "rules": [
+  "Common expenses are split equally among 11 adults. Infants have no share.",
+  "Each couple or family pays and settles as one.",
+  "Alcohol is recorded separately and split only among those who drink.",
+  "Expenses paid before the trip are already settled, so they aren’t included here."
+ ]
 }

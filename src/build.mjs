@@ -1,5 +1,5 @@
 // node src/build.mjs [data.json] [out.html]
-// expense: {date, what, cat, cur, amount, inr?, by, split, bills?}
+// expense: {date, what, cat, sub, cur, amount, inr?, by, split, bills?}
 //   inr = rupees actually charged (else amount x rates[cur]); by = a person or a unit id
 //   split = "all" | ["Name", ...] equally | {"Name": shares}; bills = ["bills/x.jpg"] (redacted)
 import fs from 'fs';

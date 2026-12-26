@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#FBF5EC">
 <meta property="og:title" content="Sri Lanka trip expenses">
@@ -29,8 +29,17 @@ h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;margin:0 0 6px}
 .note{background:#FFF1CF;color:#5C4300;border-radius:10px;padding:8px 12px;margin-top:12px;font-size:.88rem}
 .tabs{display:flex;gap:4px;padding:5px;background:#F3E8D8;border-radius:99px;position:sticky;top:8px;z-index:2;box-shadow:0 4px 14px rgba(70,45,20,.08)}
 button{font:inherit;color:inherit;cursor:pointer}
-.tab{flex:1 1 auto;border:0;background:none;border-radius:99px;padding:10px 8px;color:#5D5567;white-space:nowrap;font-size:.94rem}
-.tab:hover{background:rgba(255,255,255,.6)}.tab[aria-selected=true]{background:var(--ink);color:#FFF8EE}
+a{color:inherit}
+.tab{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border-radius:99px;padding:10px 8px;color:#5D5567;white-space:nowrap;font-size:.95rem}
+.tab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab:hover{background:rgba(255,255,255,.6)}.tab[aria-current]{background:var(--ink);color:#FFF8EE}
+.subs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none}.subs::-webkit-scrollbar{display:none}
+.subs a{flex:none;display:flex;align-items:center;gap:7px;min-height:42px;padding:0 15px;border-radius:99px;border:1px solid #E2D3BC;background:#FFFCF7;text-decoration:none;white-space:nowrap;font-size:.92rem}
+.subs i{width:10px;height:10px;border-radius:50%;background:var(--c)}.subs a:hover{background:#FBF0DF}.subs [aria-current]{background:#7A1F2B;border-color:#7A1F2B;color:#FFF6E4}.subs [aria-current] i{outline:2px solid #FFF6E4}
+.seg{display:flex;border-bottom:1px solid #E2D3BC;gap:4px;overflow-x:auto;scrollbar-width:none}.seg a{flex:1 0 auto;text-align:center;padding:11px 10px;text-decoration:none;color:var(--mute);border-bottom:3px solid transparent;font-size:.92rem;white-space:nowrap}.seg [aria-current]{color:var(--ink);font-weight:600;border-color:var(--accent)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;border-left:6px solid var(--c)}
+.empty{color:var(--mute);padding:12px 0 4px}.rules{margin:8px 0 0;padding-left:1.2em}.rules li{margin:8px 0}
+.tw{overflow-x:auto;margin:8px 0}table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}th{color:var(--mute);font-weight:500;font-size:.82rem}th,td{padding:10px 4px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .page{display:flex;flex-direction:column;gap:18px}
 .card{padding:18px clamp(14px,2.5vw,24px)}
@@ -39,11 +48,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .big{font-size:clamp(1.55rem,4.6vw,2.1rem);line-height:1.2;font-variant-numeric:tabular-nums;display:block;margin:4px 0}
 .bars{margin-top:12px}
 .bar{display:grid;grid-template-columns:minmax(92px,30%) 1fr auto 12px;gap:10px;align-items:center;width:100%;min-height:44px;padding:4px 6px;border:0;background:none;text-align:left;border-radius:8px}
-button.bar:hover{background:#FBF3E7}
+a.bar{text-decoration:none}a.bar:hover{background:#FBF3E7}
 .track{height:14px;background:var(--soft);border-radius:3px;overflow:hidden}.fill{display:block;height:100%;border-radius:0 4px 4px 0}
 .val{font-variant-numeric:tabular-nums;text-align:right;min-width:72px}.val small{color:var(--mute);display:block;font-size:.78rem;line-height:1.1}
 .chev{color:var(--accent);font-weight:600}
-.link{border:0;background:none;padding:10px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.link{display:inline-block;border:0;background:none;padding:10px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
 .av{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--c);color:#fff;font-weight:600;font-size:.85rem}
 .pay{display:flex;align-items:center;gap:10px;padding:14px 0;border-top:1px solid var(--line)}.pay:first-of-type{border-top:0}
 .pay .who{flex:1;min-width:0}.amt{font-family:var(--serif);font-size:1.35rem;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -52,7 +61,7 @@ button.bar:hover{background:#FBF3E7}
 .kv{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
 .ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
 .filters{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
-select{font:inherit;color:inherit;background:#FFFCF7;border:1px solid #DCCDB6;border-radius:10px;padding:9px;min-height:44px;flex:1 1 140px;min-width:0}
+select,input{font:inherit;color:inherit;background:#FFFCF7;border:1px solid #DCCDB6;border-radius:10px;padding:9px;min-height:44px;flex:1 1 140px;min-width:0}
 .day{display:flex;justify-content:space-between;color:var(--mute);font-size:.88rem;font-weight:600;padding:16px 0 6px;border-bottom:1px solid var(--line)}
 .exp{display:flex;gap:12px;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
 .exp>div:first-child{min-width:0;overflow-wrap:anywhere}.exp .n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
@@ -60,7 +69,7 @@ select{font:inherit;color:inherit;background:#FFFCF7;border:1px solid #DCCDB6;bo
 .bill{margin-top:6px;border:1px solid #E3B9A6;background:#FBEDE6;color:#8E3415;border-radius:99px;padding:5px 12px;font-size:.82rem}
 dialog{border:0;border-radius:14px;padding:14px;max-width:min(94vw,640px);text-align:right}dialog img{display:block;max-width:100%;max-height:78vh;margin-top:10px}dialog::backdrop{background:rgba(30,20,10,.6)}
 .gate{max-width:460px;margin:15vh auto;text-align:center}
-@media(max-width:640px){.sky{width:764px;height:140px;margin-left:calc(50% - 440px)}}
+@media(max-width:640px){body{padding-bottom:78px}.tabs{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:5;border-radius:0;background:#FFFCF7;border-top:1px solid #E2D3BC;padding:6px 4px calc(6px + env(safe-area-inset-bottom));gap:0;box-shadow:0 -4px 16px rgba(70,45,20,.1)}.tab{flex-direction:column;gap:2px;font-size:.74rem;padding:6px 0;border-radius:12px}.tab[aria-current]{background:#F7E6DA;color:#8E3415;font-weight:600}.sky{width:764px;height:140px;margin-left:calc(50% - 440px)}}
 @media(max-width:720px){.tiles{grid-template-columns:1fr 1fr;gap:10px}.tiles .card{padding:12px}}
 </style>
 </head>
@@ -136,42 +145,67 @@ const cr=[],db=[],S=[];for(const k in U){if(U[k]>.5)cr.push([k,U[k]]);if(U[k]<-.
 cr.sort((a,b)=>b[1]-a[1]);db.sort((a,b)=>b[1]-a[1]);
 while(cr.length&&db.length){const x=Math.min(cr[0][1],db[0][1]);if(x>=.5)S.push([db[0][0],cr[0][0],x]);cr[0][1]-=x;db[0][1]-=x;if(cr[0][1]<.5)cr.shift();if(db[0][1]<.5)db.shift()}
 const by=(L,k,f)=>{const o={};L.forEach(e=>o[e[k]]=(o[e[k]]||0)+f(e));return Object.entries(o).sort((a,b)=>b[1]-a[1])};
-const cats=by(E,'cat',e=>e.v),days=[...new Set(E.map(e=>e.date))].sort(),open=sum(S,s=>s[2]);
-const bars=(R,color,attr,tot)=>{const mx=Math.max(1,...R.map(r=>r[1]));return `<div class="bars">${R.map(r=>`<${attr?'button type="button" '+attr(r):'div'} class="bar"><span>${esc(r[2]||r[0])}</span><span class="track"><span class="fill" style="width:${r[1]/mx*100}%;background:${color(r[0])}"></span></span><span class="val">${rs(r[1])}${tot?`<small>${Math.round(r[1]/tot*100)}%</small>`:''}</span><span class="chev">${attr?'›':''}</span></${attr?'button':'div'}>`).join('')||'<p class="sub">Nothing here yet.</p>'}</div>`};
+const days=[...new Set(E.map(e=>e.date))].sort(),open=sum(S,s=>s[2]),slug=c=>c.toLowerCase().replace(/[^a-z]+/g,'-');
+const CATS=[...new Set([...Object.keys(D.categories),...E.map(e=>e.cat)])],ct=c=>sum(E.filter(e=>e.cat===c),e=>e.v);
+const ex=n=>n===1?'1 expense':n+' expenses',subOf=e=>e.sub||'Other';
+// rows: [key, value, label]; to(row) = link
+const bars=(R,color,o={})=>{const mx=Math.max(1,...R.map(r=>r[1]));return `<div class="bars">${R.map(r=>{const t=o.to?'a href="'+esc(o.to(r))+'"':'div';return `<${t} class="bar"><span>${esc(r[2]||r[0])}</span><span class="track"><span class="fill" style="width:${r[1]/mx*100}%;background:${color(r[0])}"></span></span><span class="val">${rs(r[1])}${o.tot?`<small>${Math.round(r[1]/o.tot*100)}%</small>`:''}</span><span class="chev">${o.to?'›':''}</span></${o.to?'a':'div'}>`}).join('')||'<p class="empty">Nothing here yet.</p>'}</div>`};
 const status=b=>Math.abs(b)<.5?'<span>Settled</span>':b>0?`<span class="ok">To get ${rs(b)}</span>`:`<span class="bad">To pay ${rs(-b)}</span>`;
 const list=(L,m)=>[...new Set(L.map(e=>e.date))].sort().reverse().map(d=>{const X=L.filter(e=>e.date===d),f=e=>m?e.s[m]||0:e.v;
   return `<div class="day"><span>${day(d)}</span><span>${rs(sum(X,f))}</span></div>`+X.map(e=>{const w=Object.keys(e.w).filter(i=>e.w[i]),x=ALL.filter(n=>!w.includes(n)),sp=!e.even?'shares: '+w.map(i=>i+' '+e.w[i]).join(', '):!x.length?'split by all '+ALL.length:w.length===1?'for '+w[0]:x.length<=3?'split by all except '+x.join(', '):'split by '+w.join(', ');
-  return `<div class="exp"><div>${esc(e.what)}<div class="sub"><span class="pill" style="--c:${cc(e.cat)}">${esc(e.cat)}</span>${esc(N[e.by])} paid, ${esc(sp)}</div>${(e.bills||[]).map((u,i)=>`<button type="button" class="bill" data-bill="${esc(u)}">View bill${e.bills.length>1?' '+(i+1):''}</button>`).join('')}</div><div class="n">${rs(f(e))}<div class="sub">${m?'of '+rs(e.v):e.cur!=='INR'?esc(e.cur)+' '+nf(e.amount):''}</div></div></div>`}).join('')}).join('')||'<p class="sub">No expenses here yet.</p>';
+  return `<div class="exp"><div>${esc(e.what)}<div class="sub"><span class="pill" style="--c:${cc(e.cat)}">${esc(e.cat)}${e.sub?': '+esc(e.sub):''}</span></div><div class="sub">${esc(N[e.by])} paid, ${esc(sp)}</div>${(e.bills||[]).map((u,i)=>`<button type="button" class="bill" data-bill="${esc(u)}">View bill${e.bills.length>1?' '+(i+1):''}</button>`).join('')}</div><div class="n">${rs(f(e))}<div class="sub">${m?'of '+rs(e.v):e.cur!=='INR'?esc(e.cur)+' '+nf(e.amount):''}</div></div></div>`}).join('')}).join('')||'<p class="empty">No expenses here yet.</p>';
 const tile=(c,l,v,s)=>`<div class="card" style="--c:${c}"><p class="sub">${l}</p><span class="big">${v}</span><p class="sub">${s}</p></div>`;
+const card=(h,p,b)=>`<div class="card"><h2>${h}</h2>${p?`<p class="sub">${p}</p>`:''}${b}</div>`;
+const subs=(base,items,on)=>`<nav class="subs" aria-label="Sub-menu">${items.map(i=>`<a href="#${base}/${i[0]}"${i[0]===on?' aria-current="page"':''}${i[2]?` style="--c:${i[2]}"`:''}>${i[2]?'<i></i>':''}${esc(i[1])}</a>`).join('')}</nav>`;
+const seg=(base,items,on)=>`<nav class="seg" aria-label="View">${items.map(i=>`<a href="#${base}/${i[0]}"${i[0]===on?' aria-current="page"':''}>${i[1]}</a>`).join('')}</nav>`;
+const pick=(items,v)=>items.some(i=>i[0]===v)?v:items[0][0];
+const dayBars=(L,f)=>bars([...new Set(L.map(e=>e.date))].sort().map(d=>[d,sum(L.filter(e=>e.date===d),f),day(d)]),()=>'#2F8F9D',{to:r=>'#expenses/'+r[0]});
+const F={cat:'',unit:'',q:''};
+const V={
+overview(a){const T=[['summary','Summary'],['days','Day by day'],['paid','Who paid']],t=pick(T,a);return subs('overview',T,t)+({
+ summary:()=>`<div class="tiles">${tile('#D9663B','Total spent',rs(total),ex(E.length))}${tile('#E9A23B','Average per person',rs(total/ALL.length),ALL.length+' people sharing')}${tile('#2F5FA7','Average per day',rs(total/(days.length||1)),days.length===1?'1 day so far':days.length+' days so far')}${tile('#2F8F9D','Still to settle',rs(open),S.length===1?'1 payment':S.length+' payments')}</div>`+card('Where the money went','Tap a category for its full break-up.',bars(CATS.map(c=>[c,ct(c)]).sort((x,y)=>y[1]-x[1]),cc,{tot:total,to:r=>'#categories/'+slug(r[0])}))+(E.length?card('Latest expenses','',list(E.filter(e=>e.date===days[days.length-1]))+'<a class="link" href="#expenses">See all expenses ›</a>'):''),
+ days:()=>card('Day by day','Tap a day to see its expenses.',dayBars(E,e=>e.v)),
+ paid:()=>card('Who paid','What each couple or family has paid, before splitting.',bars(M.map(m=>[m.id,paid[m.id],m.name]).sort((x,y)=>y[1]-x[1]),i=>col[i],{to:r=>'#groups/'+r[0]+'/paid'}))})[t]()},
+categories(a,b){const T=CATS.map(c=>[slug(c),c,cc(c)]),t=pick(T,a),c=CATS.find(x=>slug(x)===t),L=E.filter(e=>e.cat===c),tot=sum(L,e=>e.v);
+ const G=[['breakup','Break-up'],['groups','Each group'],['days','By day'],['list','Expenses']],g=pick(G,b),base='categories/'+t;
+ const sb=[...new Set([...(D.categories[c]||[]),...L.map(subOf)])].map(x=>[x,sum(L.filter(e=>subOf(e)===x),e=>e.v)]);
+ return subs('categories',T,t)+`<div class="card head" style="--c:${cc(c)}"><div><h2>${esc(c)}</h2><p class="sub">${ex(L.length)}${total?', '+Math.round(tot/total*100)+'% of the trip':''}</p></div><span class="big">${rs(tot)}</span></div>`+seg(base,G,g)+({
+ breakup:()=>card('What it was spent on',c==='Alcohol'?'Shared only by those who drink.':'',bars(sb,()=>cc(c),{tot:tot||1}))+sb.filter(x=>x[1]).map(x=>card(esc(x[0]),'',list(L.filter(e=>subOf(e)===x[0])))).join(''),
+ groups:()=>card('Share of each group','',bars(M.map(m=>[m.id,sum(L,e=>e.s[m.id]||0),m.name]),i=>col[i],{to:r=>'#groups/'+r[0]}))+card('Who paid','',bars(M.map(m=>[m.id,sum(L.filter(e=>e.by===m.id),e=>e.v),m.name]),i=>col[i])),
+ days:()=>card(esc(c)+' by day','',bars([...new Set(L.map(e=>e.date))].sort().map(d=>[d,sum(L.filter(e=>e.date===d),e=>e.v),day(d)]),()=>cc(c))),
+ list:()=>card('All '+esc(c.toLowerCase())+' expenses','',list(L))})[g]()},
+settle(a){const T=[['pay','Who pays whom'],['balances','Balances'],['repaid','Paid back'],['how','How it’s split']],t=pick(T,a);return subs('settle',T,t)+({
+ pay:()=>card('Who pays whom','Couples and families settle as one.',S.map(s=>`<div class="pay">${av(s[0],uc[s[0]])}<div class="who"><b>${esc(s[0])}</b><div class="sub">${many[s[0]]?'pay':'pays'} ${esc(s[1])}</div></div><span class="amt">${rs(s[2])}</span></div>`).join('')||`<p class="empty">${E.length?'Everyone is settled up.':'Nothing to settle yet.'}</p>`),
+ balances:()=>card('Balances','Paid, less their share.',`<div class="tw"><table><thead><tr><th>Group</th><th>Paid</th><th>Share</th><th>Balance</th></tr></thead><tbody>${M.map(m=>`<tr><td><a href="#groups/${m.id}">${esc(m.name)}</a></td><td>${rs(paid[m.id])}</td><td>${rs(share[m.id])}</td><td>${status(bal[m.id])}</td></tr>`).join('')}</tbody></table></div>`+(P.length?'<p class="sub">Balances also count money already paid back.</p>':'')),
+ repaid:()=>card('Already paid back','',P.map(p=>`<div class="exp"><div>${esc(N[p.from])} to ${esc(N[p.to])}<div class="sub">${day(p.date)}</div></div><div class="n">${rs(p.inr)}</div></div>`).join('')||'<p class="empty">No repayments recorded yet.</p>'),
+ how:()=>card('How it’s split','',`<ul class="rules">${(D.rules||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`)})[t]()},
+groups(a,b){const T=M.map(m=>[m.id,m.name,col[m.id]]),m=pick(T,a),u=M.find(x=>x.id===m),L=E.filter(e=>e.s[m]),B=E.filter(e=>e.by===m),G=[['share','Their share'],['list','Expenses'],['paid','What they paid']],g=pick(G,b);
+ return subs('groups',T,m)+`<div class="card"><div class="ph">${av(u.name,col[m])}<div><h2>${esc(u.name)}</h2><p class="sub">${u.people.length} ${u.people.length>1?'shares':'share'} in common expenses</p></div></div><div class="kv"><span>Paid</span><span>${rs(paid[m])}</span></div><div class="kv"><span>Their share</span><span>${rs(share[m])}</span></div>${Math.abs(moved[m])>.5?`<div class="kv"><span>${moved[m]>0?'Paid back':'Received back'}</span><span>${rs(Math.abs(moved[m]))}</span></div>`:''}<div class="kv"><span>Balance</span>${status(bal[m])}</div></div>`+seg('groups/'+m,G,g)+({
+ share:()=>card('Their share by category','Tap a category for its break-up.',bars(CATS.map(c=>[c,sum(L.filter(e=>e.cat===c),e=>e.s[m])]).sort((x,y)=>y[1]-x[1]),cc,{tot:share[m]||1,to:r=>'#categories/'+slug(r[0])})),
+ list:()=>card('Their share of each expense','',list(L,m)),
+ paid:()=>card('What they paid for','Full amounts, before splitting.',list(B))})[g]()},
+expenses(a){const T=[['all','All days'],...days.slice().reverse().map(d=>[d,dt(d,{day:'numeric',month:'short'})])],t=pick(T,a);
+ return subs('expenses',T,t)+card('Expenses','',`<div class="filters"><input id="fq" type="search" placeholder="Search" aria-label="Search expenses" value="${esc(F.q)}"><select id="fc" aria-label="Category"><option value="">All categories</option>${CATS.map(c=>`<option${c===F.cat?' selected':''}>${esc(c)}</option>`).join('')}</select><select id="fm" aria-label="Whose share"><option value="">Full amounts</option>${M.map(m=>`<option value="${m.id}"${m.id===F.unit?' selected':''}>${esc(m.name)}: share</option>`).join('')}</select></div><div id="rows" data-day="${t}"></div>`)}};
+const IC={overview:'M4 11l8-7 8 7v9h-5v-6H9v6H4z',categories:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',settle:'M4 8h13l-4-4M20 16H7l4 4',groups:'M8 11a3 3 0 100-6 3 3 0 000 6zM2 20c0-4 3-6 6-6s6 2 6 6M16 11a3 3 0 100-6M17 14c3 0 5 2 5 6',expenses:'M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'};
+const NAV=[['overview','Overview'],['categories','Categories'],['settle','Settle up'],['groups','Groups'],['expenses','Expenses']];
 app.innerHTML=`<header class="hero">${art}<div class="htext"><h1>Sri Lanka trip expenses</h1>
 <p class="lede">${E.length?`We’ve spent <b>${rs(total)}</b> together so far.`:'No expenses added yet.'} <span class="sub">Updated ${day(D.updated)}${D.dates?'. '+esc(D.dates):''}</span></p>
-${(D.route||[]).length?`<ol class="route">${D.route.map(r=>`<li>${esc(r)}</li>`).join('')}</ol>`:''}${D.sample?'<p class="note">Sample names and figures, to show the layout.</p>':''}</div></header>
-<nav class="tabs" role="tablist" aria-label="Views">${[['overview','Overview'],['settle','Settle up'],['people','People'],['expenses','Expenses']].map(t=>`<button class="tab" type="button" role="tab" data-go="${t[0]}">${t[1]}</button>`).join('')}</nav>
-<section class="page" id="overview"><div class="tiles">
-${tile('#D9663B','Total trip spend',rs(total),E.length+(E.length===1?' expense':' expenses'))}${tile('#E9A23B','Average per person',rs(total/ALL.length),ALL.length+' people sharing')}${tile('#2F5FA7','Average per day',rs(total/(days.length||1)),days.length+' days with spends')}${tile('#2F8F9D','Still to settle',rs(open),S.length+(S.length===1?' payment':' payments'))}</div>
-<div class="card"><h2>Where the money went</h2><p class="sub">Tap a category to see every expense in it.</p>${bars(cats,cc,r=>`data-cat="${esc(r[0])}"`,total)}</div>
-<div class="card"><h2>Day by day</h2>${bars(days.map(d=>[d,sum(E.filter(e=>e.date===d),e=>e.v),day(d)]),()=>'#2F8F9D')}</div>
-<div class="card"><h2>Who paid</h2><p class="sub">What each couple or family has paid, before splitting.</p>${bars(M.map(m=>[m.id,paid[m.id],m.name]).sort((a,b)=>b[1]-a[1]),i=>col[i],r=>`data-person="${esc(r[0])}"`)}</div></section>
-<section class="page" id="settle"><div class="card"><h2>Who pays whom</h2><p class="sub">Couples and families settle as one.</p>${S.map(s=>`<div class="pay">${av(s[0],uc[s[0]])}<div class="who"><b>${esc(s[0])}</b><div class="sub">${many[s[0]]?'pay':'pays'} ${esc(s[1])}</div></div><span class="amt">${rs(s[2])}</span></div>`).join('')||`<p style="margin-top:12px">${E.length?'Everyone is settled up.':'Nothing to settle yet.'}</p>`}</div>
-${P.length?`<div class="card"><h2>Already paid back</h2><p class="sub">Counted in the balances above.</p>${P.map(p=>`<div class="exp"><div>${esc(N[p.from])} to ${esc(N[p.to])}<div class="sub">${day(p.date)}</div></div><div class="n">${rs(p.inr)}</div></div>`).join('')}</div>`:''}</section>
-<section class="page" id="people"><div class="people">${M.map(m=>`<div class="card"><div class="ph">${av(m.name,col[m.id])}<h2>${esc(m.name)}</h2></div><p class="sub">${m.people.length} ${m.people.length>1?'shares':'share'} in expenses split by all</p><div class="kv" style="margin-top:8px"><span>Paid</span><span>${rs(paid[m.id])}</span></div><div class="kv"><span>Their share</span><span>${rs(share[m.id])}</span></div>${moved[m.id]?`<div class="kv"><span>${moved[m.id]>0?'Paid back':'Received back'}</span><span>${rs(Math.abs(moved[m.id]))}</span></div>`:''}<div class="kv"><span>Balance</span>${status(bal[m.id])}</div><button class="link" type="button" data-person="${esc(m.id)}">See their expenses ›</button></div>`).join('')}</div></section>
-<section class="page" id="expenses"><div class="card"><h2>All expenses</h2><div class="filters"><select id="fc" aria-label="Category"><option value="">All categories</option>${cats.map(c=>`<option>${esc(c[0])}</option>`).join('')}</select><select id="fm" aria-label="Whose share"><option value="">Full amounts</option>${M.map(m=>`<option value="${esc(m.id)}">${esc(m.name)}: share</option>`).join('')}</select></div><div id="rows"></div></div></section>
-<section class="page" id="detail"></section>`;
+${(D.route||[]).length?`<ol class="route">${D.route.map(r=>`<li>${esc(r)}</li>`).join('')}</ol>`:''}${D.sample?'<p class="note">Preview with made-up figures.</p>':''}</div></header>
+<nav class="tabs" aria-label="Main menu">${NAV.map(t=>`<a class="tab" href="#${t[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[t[0]]}"/></svg>${t[1]}</a>`).join('')}</nav><div class="page" id="view"></div>`;
 const $=i=>document.getElementById(i);
-const draw=()=>{const c=$('fc').value,m=$('fm').value,L=E.filter(e=>(!c||e.cat===c)&&(!m||e.s[m]));$('rows').innerHTML=`<p class="sub">${L.length===1?'1 expense':L.length+' expenses'}, ${rs(sum(L,e=>m?e.s[m]:e.v))}</p>`+list(L,m)};
-$('fc').onchange=$('fm').onchange=draw;draw();
-let cur={v:'overview'};
-function show(s,scroll){cur=s;const v=s.cat||s.person?'detail':s.v;
-  if(s.cat){const L=E.filter(e=>e.cat===s.cat),t=sum(L,e=>e.v);$('detail').innerHTML=`<button class="link" type="button" data-back>‹ Back</button><div class="card"><h2>${esc(s.cat)}</h2><span class="big">${rs(t)}</span><p class="sub">${L.length===1?'1 expense':L.length+' expenses'}. Share of each couple or family:</p>${bars(M.map(m=>[m.id,sum(L,e=>e.s[m.id]||0),m.name]),i=>col[i])}</div><div class="card"><h2>Expenses</h2>${list(L)}</div>`}
-  if(s.person){const m=s.person,L=E.filter(e=>e.s[m]),B=E.filter(e=>e.by===m);$('detail').innerHTML=`<button class="link" type="button" data-back>‹ Back</button><div class="card"><div class="ph">${av(N[m],col[m])}<h2>${esc(N[m])}</h2></div><p class="sub">Share of the trip</p><span class="big">${rs(share[m])}</span><p>${status(bal[m])}</p>${bars(by(L,'cat',e=>e.s[m]),cc,null,share[m])}</div><div class="card"><h2>Their share of each expense</h2>${list(L,m)}</div><div class="card"><h2>What ${esc(N[m])} paid for</h2>${list(B)}</div>`}
-  document.querySelectorAll('.page').forEach(p=>p.hidden=p.id!==v);
-  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.go===s.v));
-  if(scroll){const y=document.querySelector('.tabs').offsetTop;if(scrollY>y||v==='detail')scrollTo(0,document.querySelector('.hero').offsetTop+document.querySelector('.hero').offsetHeight+8)}}
-let depth=0;const go=s=>{try{history.pushState(s,'');depth++}catch(e){}show(s,true)};
-addEventListener('popstate',e=>{depth=Math.max(0,depth-1);show(e.state||{v:'overview'},true)});
-app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
-  if(d.bill){$('bv').querySelector('img').src=d.bill;$('bv').showModal()}else if(d.go)go({v:d.go});else if(d.cat)go({v:cur.v,cat:d.cat});else if(d.person)go({v:cur.v,person:d.person});else if('back'in d){if(depth)history.back();else show({v:cur.v},true)}});
-show(cur);
+const rows=()=>{const q=F.q.trim().toLowerCase(),d=$('rows').dataset.day,L=E.filter(e=>(d==='all'||e.date===d)&&(!F.cat||e.cat===F.cat)&&(!F.unit||e.s[F.unit])&&(!q||(e.what+' '+e.cat+' '+(e.sub||'')+' '+N[e.by]).toLowerCase().includes(q)));
+  $('rows').innerHTML=`<p class="sub">${ex(L.length)}, ${rs(sum(L,e=>F.unit?e.s[F.unit]:e.v))}</p>`+list(L,F.unit)};
+let first=true,last='';
+function show(){let h=location.hash.slice(1).split('/'),v=V[h[0]]?h[0]:'overview';
+  const y=scrollY;$('view').innerHTML=V[v](h[1],h[2]);
+  document.querySelectorAll('.tab').forEach(b=>b.getAttribute('href')==='#'+v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+  const on=document.querySelector('.subs [aria-current]');if(on)on.parentNode.scrollLeft=on.offsetLeft-on.parentNode.offsetLeft-40;
+  if(v==='expenses'){rows();$('fq').oninput=e=>{F.q=e.target.value;rows()};$('fc').onchange=e=>{F.cat=e.target.value;rows()};$('fm').onchange=e=>{F.unit=e.target.value;rows()}}
+  const top=$('view').offsetTop-(innerWidth>640?80:12),k=v+'/'+(h[1]||'');
+  if(!first)scrollTo(0,k===last?y:Math.min(y,top));first=false;last=k}
+addEventListener('hashchange',show);
+app.addEventListener('click',e=>{const b=e.target.closest('[data-bill]');if(b){$('bv').querySelector('img').src=b.dataset.bill;$('bv').showModal()}});
+show();
 }catch(err){gate('Something in the trip data needs fixing',esc(err.message))}
 })();
 </script>
