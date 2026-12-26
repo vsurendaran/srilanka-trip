@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#FBF5EC">
+<meta property="og:title" content="Sri Lanka trip expenses">
+<meta property="og:description" content="What we spent, who paid, and who owes whom">
+<title>Sri Lanka trip expenses</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5/400.css">
+<style>
+:root{color-scheme:light;--ink:#2A2733;--mute:#6A6274;--card:#fff;--line:#ECE0CF;--soft:#F3EADD;--accent:#B8461F;--ok:#1F7556;--bad:#B23A30;--serif:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 420px at 0 0,rgba(47,143,157,.12),transparent 60%),radial-gradient(900px 420px at 100% 0,rgba(233,162,59,.16),transparent 60%),#FBF5EC;min-height:100vh}
+#app{max-width:1000px;margin:0 auto;padding:clamp(12px,3vw,32px);display:flex;flex-direction:column;gap:18px}
+h1,h2,.big{font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+h2{font-size:1.35rem;margin:0 0 4px}p{margin:0}
+.sub{color:var(--mute);font-size:.875rem}
+.hero,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 2px rgba(70,45,20,.05),0 10px 28px rgba(70,45,20,.06)}
+.hero{border-radius:22px;overflow:hidden}
+.sky{display:block;width:100%;aspect-ratio:1200/220}
+.batik{display:block;width:100%;height:16px}
+.htext{padding:18px clamp(16px,3vw,28px) 22px}
+h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.15;margin:0 0 6px}
+.lede b{font-variant-numeric:tabular-nums}
+.route{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0}
+.route li{font-size:.82rem;padding:3px 10px;border-radius:99px;background:#E7F2F1;color:#1C5D67;border:1px solid #C2DEDD}
+.note{background:#FFF1CF;color:#5C4300;border-radius:10px;padding:8px 12px;margin-top:12px;font-size:.88rem}
+.tabs{display:flex;gap:4px;padding:5px;background:#F3E8D8;border-radius:99px;position:sticky;top:8px;z-index:2;box-shadow:0 4px 14px rgba(70,45,20,.08)}
+button{font:inherit;color:inherit;cursor:pointer}
+.tab{flex:1 1 auto;border:0;background:none;border-radius:99px;padding:10px 8px;color:#5D5567;white-space:nowrap;font-size:.94rem}
+.tab:hover{background:rgba(255,255,255,.6)}.tab[aria-selected=true]{background:var(--ink);color:#FFF8EE}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.page{display:flex;flex-direction:column;gap:18px}
+.card{padding:18px clamp(14px,2.5vw,24px)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tiles .card{border-top:4px solid var(--c);padding:14px 16px}
+.big{font-size:clamp(1.55rem,4.6vw,2.1rem);line-height:1.2;font-variant-numeric:tabular-nums;display:block;margin:4px 0}
+.bars{margin-top:12px}
+.bar{display:grid;grid-template-columns:minmax(92px,30%) 1fr auto 12px;gap:10px;align-items:center;width:100%;min-height:44px;padding:4px 6px;border:0;background:none;text-align:left;border-radius:8px}
+button.bar:hover{background:#FBF3E7}
+.track{height:14px;background:var(--soft);border-radius:3px;overflow:hidden}.fill{display:block;height:100%;border-radius:0 4px 4px 0}
+.val{font-variant-numeric:tabular-nums;text-align:right;min-width:72px}.val small{color:var(--mute);display:block;font-size:.78rem;line-height:1.1}
+.chev{color:var(--accent);font-weight:600}
+.link{border:0;background:none;padding:10px 0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.av{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--c);color:#fff;font-weight:600;font-size:.85rem}
+.pay{display:flex;align-items:center;gap:10px;padding:14px 0;border-top:1px solid var(--line)}.pay:first-of-type{border-top:0}
+.pay .who{flex:1;min-width:0}.amt{font-family:var(--serif);font-size:1.35rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.ph{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.kv{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.filters{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
+select{font:inherit;color:inherit;background:#FFFCF7;border:1px solid #DCCDB6;border-radius:10px;padding:9px;min-height:44px;flex:1 1 140px;min-width:0}
+.day{display:flex;justify-content:space-between;color:var(--mute);font-size:.88rem;font-weight:600;padding:16px 0 6px;border-bottom:1px solid var(--line)}
+.exp{display:flex;gap:12px;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.exp>div:first-child{min-width:0;overflow-wrap:anywhere}.exp .n{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.pill{display:inline-block;font-size:.78rem;padding:0 8px;border-radius:99px;color:color-mix(in srgb,var(--c) 70%,#000);background:color-mix(in srgb,var(--c) 13%,#fff);border:1px solid color-mix(in srgb,var(--c) 30%,#fff);margin-right:4px}
+.bill{margin-top:6px;border:1px solid #E3B9A6;background:#FBEDE6;color:#8E3415;border-radius:99px;padding:5px 12px;font-size:.82rem}
+dialog{border:0;border-radius:14px;padding:14px;max-width:min(94vw,640px);text-align:right}dialog img{display:block;max-width:100%;max-height:78vh;margin-top:10px}dialog::backdrop{background:rgba(30,20,10,.6)}
+.gate{max-width:460px;margin:15vh auto;text-align:center}
+@media(max-width:640px){.sky{width:764px;height:140px;margin-left:calc(50% - 440px)}}
+@media(max-width:720px){.tiles{grid-template-columns:1fr 1fr;gap:10px}.tiles .card{padding:12px}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<dialog id="bv"><button class="link" type="button" onclick="this.closest('dialog').close()">Close</button><img alt="Photo of the bill"></dialog>
+<template id="art">
+<svg class="sky" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Sri Lanka: tea hills, a train on the Nine Arch Bridge, Sigiriya rock, a white stupa, an elephant, palms and stilt fishermen at sea">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F6E7E"/><stop offset=".42" stop-color="#7DB6AE"/><stop offset=".72" stop-color="#F7CF8F"/><stop offset="1" stop-color="#F3A66B"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C77A4A"/><stop offset="1" stop-color="#8A4A34"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F9AA6"/><stop offset="1" stop-color="#176476"/></linearGradient>
+</defs>
+<rect width="1200" height="220" fill="url(#g1)"/>
+<circle cx="742" cy="78" r="58" fill="#FFE9B0" opacity=".35"/><circle cx="742" cy="78" r="37" fill="#FFE9B0"/>
+<g fill="#fff" opacity=".45"><path d="M330 46q12-15 28-6 14-13 28 2 16-2 18 10h-82q-2-6 8-6z"/><path d="M905 40q10-13 24-5 12-11 24 2 14-2 16 9h-72q-2-6 8-6z"/><path d="M95 52q10-12 22-5 12-10 22 2 13-1 14 8H86q0-5 9-5z"/></g>
+<g stroke="#1D4A52" stroke-width="2" fill="none" stroke-linecap="round"><path d="M620 42q7-7 11 0 4-7 11 0M650 58q5-5 8 0 3-5 8 0M588 62q5-5 8 0 3-5 8 0"/></g>
+<path d="M0 150L70 118 130 138 215 74 290 134 350 112 430 146 520 116 610 150 700 122 800 150 900 118 990 146 1090 122 1200 150V220H0Z" fill="#4F8F8C" opacity=".75"/>
+<!-- Sigiriya -->
+<path d="M690 186L700 122Q702 100 716 98L742 92 772 95 797 92Q810 95 812 112L822 186Z" fill="url(#g2)"/>
+<path d="M716 98L742 92 772 95 797 92 806 97 770 101 740 99Z" fill="#5F8A46"/>
+<path d="M722 110L717 180M746 104L748 178M774 106L779 180M796 106L804 178" stroke="#6E3827" stroke-width="2" opacity=".5" fill="none"/>
+<path d="M716 150L735 146 752 151" stroke="#F3D2A6" stroke-width="2" fill="none"/>
+<!-- tea hills -->
+<path d="M0 176Q90 112 200 142T400 150Q540 160 650 206V220H0Z" fill="#4C8A4E"/>
+<g stroke="#8FBF6A" stroke-width="2.5" fill="none" opacity=".75"><path d="M0 188Q90 126 200 155T400 163Q510 170 590 194"/><path d="M0 200Q90 140 200 168T400 175Q480 182 545 200"/><path d="M0 212Q90 154 200 181T400 187Q450 192 490 204"/></g>
+<!-- Nine Arch style viaduct -->
+<path fill-rule="evenodd" fill="#B98A66" d="M282 126H622V204H282ZM292 204V156a14 14 0 0 1 28 0V204ZM329 204V156a14 14 0 0 1 28 0V204ZM366 204V156a14 14 0 0 1 28 0V204ZM403 204V156a14 14 0 0 1 28 0V204ZM440 204V156a14 14 0 0 1 28 0V204ZM477 204V156a14 14 0 0 1 28 0V204ZM514 204V156a14 14 0 0 1 28 0V204ZM551 204V156a14 14 0 0 1 28 0V204ZM588 204V156a14 14 0 0 1 28 0V204Z"/>
+<path d="M278 124H626V131H278Z" fill="#8D6249"/>
+<g><rect x="332" y="104" width="54" height="19" rx="3" fill="#2F5FA7"/><rect x="389" y="104" width="54" height="19" rx="3" fill="#2F5FA7"/><rect x="446" y="104" width="54" height="19" rx="3" fill="#2F5FA7"/><path d="M503 104h40q13 2 15 19h-55z" fill="#B8332B"/><g fill="#FFF1C9"><path d="M337 108h9v7h-9zM350 108h9v7h-9zM363 108h9v7h-9zM394 108h9v7h-9zM407 108h9v7h-9zM420 108h9v7h-9zM451 108h9v7h-9zM464 108h9v7h-9zM477 108h9v7h-9zM537 108h7q5 2 6 7h-13z"/></g><path d="M332 118h168" stroke="#F2C230" stroke-width="2"/></g>
+<!-- ground -->
+<path d="M0 206Q200 192 420 202T820 188Q920 186 985 204L1010 220H0Z" fill="#2F6B4F"/>
+<!-- stupa -->
+<g><path d="M836 192h112v-9H836zM844 183h96v-7h-96z" fill="#E9DFCB"/><path d="M850 176Q848 126 892 124 936 126 934 176Z" fill="#FFFDF7"/><path d="M910 127Q936 134 934 176h-14Q924 142 910 127Z" fill="#E4D9C4"/><path d="M880 112h24v13h-24z" fill="#F4ECDC"/><path d="M885 112L892 76 899 112Z" fill="#E9A23B"/><circle cx="892" cy="75" r="3.5" fill="#FFE9B0"/></g>
+<!-- elephant -->
+<g fill="#5B5966"><path d="M652 204v-24q0-18 20-19h18q17 0 20 14l1 29h-12v-15h-20v15z"/><circle cx="650" cy="173" r="13"/><path d="M641 172q-9 10-7 24 0 6-6 5l-1 4q11 2 12-9 0-9 9-15z"/><path d="M711 176q5 7 3 15" stroke="#5B5966" stroke-width="2.5" fill="none"/></g><path d="M655 163q12 1 10 13-3 10-12 5z" fill="#77747F"/><circle cx="645" cy="170" r="1.6" fill="#fff"/><path d="M640 181q-3 5-8 4" stroke="#FFF8E8" stroke-width="2.5" fill="none"/>
+<!-- sea and stilt fishermen -->
+<path d="M960 196Q985 188 1010 194T1060 194 1110 194 1160 194 1200 194V220H975Z" fill="url(#g3)"/>
+<g stroke="#D8F0EC" stroke-width="2" fill="none" opacity=".7"><path d="M1000 204q10-5 20 0t20 0M1080 209q10-5 20 0t20 0M1140 202q10-5 20 0t20 0"/></g>
+<g stroke="#3A2A26" fill="none" stroke-linecap="round"><g stroke-width="3"><path d="M1030 208V128M1090 212V136"/><path d="M1020 160h20M1080 168h20" /></g><g stroke-width="1.5"><path d="M1034 143L1068 122M1068 122V196M1094 151L1128 130M1128 130V200"/></g></g>
+<g fill="#3A2A26"><circle cx="1036" cy="133" r="5"/><path d="M1031 139h9l3 20h-12z"/><circle cx="1096" cy="141" r="5"/><path d="M1091 147h9l3 20h-12z"/></g><path d="M1031 153h12l1 8h-13z" fill="#C2453A"/><path d="M1091 161h12l1 8h-13z" fill="#E9A23B"/>
+<!-- palms -->
+<g id="palm"><path d="M1168 220Q1160 160 1146 112" stroke="#4A3328" stroke-width="7" fill="none"/><g fill="#1F5A45"><path d="M1146 112q-34-18-56 6 28-10 54 0z"/><path d="M1146 112q-24-34-54-24 32 4 52 28z"/><path d="M1146 112q0-34 30-40-18 18-26 42z"/><path d="M1146 112q28-22 54-2-28-6-52 7z"/><path d="M1146 112q28 0 38 28-18-18-40-22z"/><path d="M1146 112q-24 6-30 32 14-20 34-26z"/></g><g fill="#C98A3B"><circle cx="1143" cy="117" r="4.5"/><circle cx="1151" cy="118" r="4.5"/></g></g>
+<use href="#palm" transform="translate(1212 6) scale(-1 1)"/><use href="#palm" transform="translate(-425 88) scale(.6)"/>
+</svg>
+<svg class="batik" aria-hidden="true"><defs><pattern id="bt" width="32" height="16" patternUnits="userSpaceOnUse"><rect width="32" height="16" fill="#7A1F2B"/><path d="M16 1Q22 8 16 15 10 8 16 1ZM0 1Q6 8 0 15ZM32 1Q26 8 32 15Z" fill="#E9A23B"/><path d="M8 5l3 3-3 3-3-3zM24 5l3 3-3 3-3-3z" fill="#F7E3B8"/><path d="M0 .5h32M0 15.5h32" stroke="#E9A23B"/></pattern></defs><rect width="100%" height="16" fill="url(#bt)"/></svg>
+</template>
+<script type="application/json" id="data">{"sample":false,"updated":"2026-12-26","dates":"","route":[],"rates":{"INR":1},"units":[{"id":"dv","name":"Divya & Vignesh","people":["Divya","Vignesh"]},{"id":"sr","name":"Sahana & Ramu","people":["Sahana","Ramu"]},{"id":"srr","name":"Sriram & Ramya","people":["Sriram","Ramya"]},{"id":"as","name":"Adith & Sowmya","people":["Adith","Sowmya"]},{"id":"an","name":"Akshu & Nitin","people":["Akshu","Nitin"]},{"id":"sa","name":"Sathya","people":["Sathya"]}],"expenses":[],"payments":[]}</script>
+<script>
+(async function(){
+const app=document.getElementById('app'),art=document.getElementById('art').innerHTML;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const gate=(h,p)=>{app.innerHTML=`<div class="hero">${art}<div class="htext"><h1>${h}</h1><p class="sub">${p}</p></div></div>`};
+const D=JSON.parse(document.getElementById('data').textContent);
+try{
+const rs=n=>'₹'+Math.round(n).toLocaleString('en-IN'),nf=n=>n.toLocaleString('en-IN');
+const dt=(s,o)=>new Date(s+'T00:00:00').toLocaleDateString('en-IN',o),day=s=>dt(s,{weekday:'short',day:'numeric',month:'short'});
+const CC={'Stay':'#2F5FA7','Food & drinks':'#D9663B','Transport':'#2F8F9D','Activities':'#7A8F4E','Shopping':'#C8577A','Alcohol':'#A8452A','Flights & visa':'#8C6BB1'},cc=c=>CC[c]||'#8A7F76';
+const MC=['#A8452A','#1F6E7E','#7A5A12','#5E3F8C','#2F6B4F','#A03561','#2F5FA7','#5A5560'];
+const M=D.units,N={},col={},PU={},ALL=[];M.forEach(u=>u.people.forEach(n=>{PU[n]=u.id;ALL.push(n)}));const pay=n=>N[n]?n:PU[n];M.forEach((m,i)=>{N[m.id]=m.name;col[m.id]=MC[i%8]});
+const known=i=>{if(!(i in N))throw Error('Unknown member "'+i+'"');return i};
+const av=(n,c)=>`<span class="av" style="--c:${c}" aria-hidden="true">${esc(n.split(/[\s&]+/).map(w=>w[0]).join('').slice(0,2).toUpperCase())}</span>`;
+const paid={},share={},moved={};M.forEach(m=>paid[m.id]=share[m.id]=moved[m.id]=0);
+const E=D.expenses.map(e=>{const v=e.inr!=null?e.inr:e.amount*D.rates[e.cur];if(!isFinite(v))throw Error('No amount or rate for "'+e.what+'"');
+  let w={};if(e.split==='all')ALL.forEach(n=>w[n]=1);else if(Array.isArray(e.split))e.split.forEach(i=>w[i]=1);else w=e.split;
+  const t=Object.values(w).reduce((a,b)=>a+b,0);if(!t)throw Error('No split for "'+e.what+'"');
+  const s={};for(const i in w)if(w[i]){if(!PU[i])throw Error('Unknown person "'+i+'"');s[PU[i]]=(s[PU[i]]||0)+v*w[i]/t}const by=known(pay(e.by));paid[by]+=v;for(const i in s)share[i]+=s[i];
+  return{...e,by,w,v,s,even:new Set(Object.values(w)).size===1}});
+const P=D.payments||[];P.forEach(p=>{moved[known(p.from)]+=p.inr;moved[known(p.to)]-=p.inr});
+const sum=(L,f)=>L.reduce((a,e)=>a+f(e),0),total=sum(E,e=>e.v),bal={};M.forEach(m=>bal[m.id]=paid[m.id]+moved[m.id]-share[m.id]);
+const U={},uc={},many={};M.forEach(m=>{U[m.name]=bal[m.id];uc[m.name]=col[m.id];many[m.name]=m.people.length>1});
+const cr=[],db=[],S=[];for(const k in U){if(U[k]>.5)cr.push([k,U[k]]);if(U[k]<-.5)db.push([k,-U[k]])}
+cr.sort((a,b)=>b[1]-a[1]);db.sort((a,b)=>b[1]-a[1]);
+while(cr.length&&db.length){const x=Math.min(cr[0][1],db[0][1]);if(x>=.5)S.push([db[0][0],cr[0][0],x]);cr[0][1]-=x;db[0][1]-=x;if(cr[0][1]<.5)cr.shift();if(db[0][1]<.5)db.shift()}
+const by=(L,k,f)=>{const o={};L.forEach(e=>o[e[k]]=(o[e[k]]||0)+f(e));return Object.entries(o).sort((a,b)=>b[1]-a[1])};
+const cats=by(E,'cat',e=>e.v),days=[...new Set(E.map(e=>e.date))].sort(),open=sum(S,s=>s[2]);
+const bars=(R,color,attr,tot)=>{const mx=Math.max(1,...R.map(r=>r[1]));return `<div class="bars">${R.map(r=>`<${attr?'button type="button" '+attr(r):'div'} class="bar"><span>${esc(r[2]||r[0])}</span><span class="track"><span class="fill" style="width:${r[1]/mx*100}%;background:${color(r[0])}"></span></span><span class="val">${rs(r[1])}${tot?`<small>${Math.round(r[1]/tot*100)}%</small>`:''}</span><span class="chev">${attr?'›':''}</span></${attr?'button':'div'}>`).join('')||'<p class="sub">Nothing here yet.</p>'}</div>`};
+const status=b=>Math.abs(b)<.5?'<span>Settled</span>':b>0?`<span class="ok">To get ${rs(b)}</span>`:`<span class="bad">To pay ${rs(-b)}</span>`;
+const list=(L,m)=>[...new Set(L.map(e=>e.date))].sort().reverse().map(d=>{const X=L.filter(e=>e.date===d),f=e=>m?e.s[m]||0:e.v;
+  return `<div class="day"><span>${day(d)}</span><span>${rs(sum(X,f))}</span></div>`+X.map(e=>{const w=Object.keys(e.w).filter(i=>e.w[i]),x=ALL.filter(n=>!w.includes(n)),sp=!e.even?'shares: '+w.map(i=>i+' '+e.w[i]).join(', '):!x.length?'split by all '+ALL.length:w.length===1?'for '+w[0]:x.length<=3?'split by all except '+x.join(', '):'split by '+w.join(', ');
+  return `<div class="exp"><div>${esc(e.what)}<div class="sub"><span class="pill" style="--c:${cc(e.cat)}">${esc(e.cat)}</span>${esc(N[e.by])} paid, ${esc(sp)}</div>${(e.bills||[]).map((u,i)=>`<button type="button" class="bill" data-bill="${esc(u)}">View bill${e.bills.length>1?' '+(i+1):''}</button>`).join('')}</div><div class="n">${rs(f(e))}<div class="sub">${m?'of '+rs(e.v):e.cur!=='INR'?esc(e.cur)+' '+nf(e.amount):''}</div></div></div>`}).join('')}).join('')||'<p class="sub">No expenses here yet.</p>';
+const tile=(c,l,v,s)=>`<div class="card" style="--c:${c}"><p class="sub">${l}</p><span class="big">${v}</span><p class="sub">${s}</p></div>`;
+app.innerHTML=`<header class="hero">${art}<div class="htext"><h1>Sri Lanka trip expenses</h1>
+<p class="lede">${E.length?`We’ve spent <b>${rs(total)}</b> together so far.`:'No expenses added yet.'} <span class="sub">Updated ${day(D.updated)}${D.dates?'. '+esc(D.dates):''}</span></p>
+${(D.route||[]).length?`<ol class="route">${D.route.map(r=>`<li>${esc(r)}</li>`).join('')}</ol>`:''}${D.sample?'<p class="note">Sample names and figures, to show the layout.</p>':''}</div></header>
+<nav class="tabs" role="tablist" aria-label="Views">${[['overview','Overview'],['settle','Settle up'],['people','People'],['expenses','Expenses']].map(t=>`<button class="tab" type="button" role="tab" data-go="${t[0]}">${t[1]}</button>`).join('')}</nav>
+<section class="page" id="overview"><div class="tiles">
+${tile('#D9663B','Total trip spend',rs(total),E.length+(E.length===1?' expense':' expenses'))}${tile('#E9A23B','Average per person',rs(total/ALL.length),ALL.length+' people sharing')}${tile('#2F5FA7','Average per day',rs(total/(days.length||1)),days.length+' days with spends')}${tile('#2F8F9D','Still to settle',rs(open),S.length+(S.length===1?' payment':' payments'))}</div>
+<div class="card"><h2>Where the money went</h2><p class="sub">Tap a category to see every expense in it.</p>${bars(cats,cc,r=>`data-cat="${esc(r[0])}"`,total)}</div>
+<div class="card"><h2>Day by day</h2>${bars(days.map(d=>[d,sum(E.filter(e=>e.date===d),e=>e.v),day(d)]),()=>'#2F8F9D')}</div>
+<div class="card"><h2>Who paid</h2><p class="sub">What each couple or family has paid, before splitting.</p>${bars(M.map(m=>[m.id,paid[m.id],m.name]).sort((a,b)=>b[1]-a[1]),i=>col[i],r=>`data-person="${esc(r[0])}"`)}</div></section>
+<section class="page" id="settle"><div class="card"><h2>Who pays whom</h2><p class="sub">Couples and families settle as one.</p>${S.map(s=>`<div class="pay">${av(s[0],uc[s[0]])}<div class="who"><b>${esc(s[0])}</b><div class="sub">${many[s[0]]?'pay':'pays'} ${esc(s[1])}</div></div><span class="amt">${rs(s[2])}</span></div>`).join('')||`<p style="margin-top:12px">${E.length?'Everyone is settled up.':'Nothing to settle yet.'}</p>`}</div>
+${P.length?`<div class="card"><h2>Already paid back</h2><p class="sub">Counted in the balances above.</p>${P.map(p=>`<div class="exp"><div>${esc(N[p.from])} to ${esc(N[p.to])}<div class="sub">${day(p.date)}</div></div><div class="n">${rs(p.inr)}</div></div>`).join('')}</div>`:''}</section>
+<section class="page" id="people"><div class="people">${M.map(m=>`<div class="card"><div class="ph">${av(m.name,col[m.id])}<h2>${esc(m.name)}</h2></div><p class="sub">${m.people.length} ${m.people.length>1?'shares':'share'} in expenses split by all</p><div class="kv" style="margin-top:8px"><span>Paid</span><span>${rs(paid[m.id])}</span></div><div class="kv"><span>Their share</span><span>${rs(share[m.id])}</span></div>${moved[m.id]?`<div class="kv"><span>${moved[m.id]>0?'Paid back':'Received back'}</span><span>${rs(Math.abs(moved[m.id]))}</span></div>`:''}<div class="kv"><span>Balance</span>${status(bal[m.id])}</div><button class="link" type="button" data-person="${esc(m.id)}">See their expenses ›</button></div>`).join('')}</div></section>
+<section class="page" id="expenses"><div class="card"><h2>All expenses</h2><div class="filters"><select id="fc" aria-label="Category"><option value="">All categories</option>${cats.map(c=>`<option>${esc(c[0])}</option>`).join('')}</select><select id="fm" aria-label="Whose share"><option value="">Full amounts</option>${M.map(m=>`<option value="${esc(m.id)}">${esc(m.name)}: share</option>`).join('')}</select></div><div id="rows"></div></div></section>
+<section class="page" id="detail"></section>`;
+const $=i=>document.getElementById(i);
+const draw=()=>{const c=$('fc').value,m=$('fm').value,L=E.filter(e=>(!c||e.cat===c)&&(!m||e.s[m]));$('rows').innerHTML=`<p class="sub">${L.length===1?'1 expense':L.length+' expenses'}, ${rs(sum(L,e=>m?e.s[m]:e.v))}</p>`+list(L,m)};
+$('fc').onchange=$('fm').onchange=draw;draw();
+let cur={v:'overview'};
+function show(s,scroll){cur=s;const v=s.cat||s.person?'detail':s.v;
+  if(s.cat){const L=E.filter(e=>e.cat===s.cat),t=sum(L,e=>e.v);$('detail').innerHTML=`<button class="link" type="button" data-back>‹ Back</button><div class="card"><h2>${esc(s.cat)}</h2><span class="big">${rs(t)}</span><p class="sub">${L.length===1?'1 expense':L.length+' expenses'}. Share of each couple or family:</p>${bars(M.map(m=>[m.id,sum(L,e=>e.s[m.id]||0),m.name]),i=>col[i])}</div><div class="card"><h2>Expenses</h2>${list(L)}</div>`}
+  if(s.person){const m=s.person,L=E.filter(e=>e.s[m]),B=E.filter(e=>e.by===m);$('detail').innerHTML=`<button class="link" type="button" data-back>‹ Back</button><div class="card"><div class="ph">${av(N[m],col[m])}<h2>${esc(N[m])}</h2></div><p class="sub">Share of the trip</p><span class="big">${rs(share[m])}</span><p>${status(bal[m])}</p>${bars(by(L,'cat',e=>e.s[m]),cc,null,share[m])}</div><div class="card"><h2>Their share of each expense</h2>${list(L,m)}</div><div class="card"><h2>What ${esc(N[m])} paid for</h2>${list(B)}</div>`}
+  document.querySelectorAll('.page').forEach(p=>p.hidden=p.id!==v);
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.go===s.v));
+  if(scroll){const y=document.querySelector('.tabs').offsetTop;if(scrollY>y||v==='detail')scrollTo(0,document.querySelector('.hero').offsetTop+document.querySelector('.hero').offsetHeight+8)}}
+let depth=0;const go=s=>{try{history.pushState(s,'');depth++}catch(e){}show(s,true)};
+addEventListener('popstate',e=>{depth=Math.max(0,depth-1);show(e.state||{v:'overview'},true)});
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.bill){$('bv').querySelector('img').src=d.bill;$('bv').showModal()}else if(d.go)go({v:d.go});else if(d.cat)go({v:cur.v,cat:d.cat});else if(d.person)go({v:cur.v,person:d.person});else if('back'in d){if(depth)history.back();else show({v:cur.v},true)}});
+show(cur);
+}catch(err){gate('Something in the trip data needs fixing',esc(err.message))}
+})();
+</script>
+</body>
+</html>

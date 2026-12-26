@@ -1,0 +1,17 @@
+{
+ "sample": false,
+ "updated": "2026-12-26",
+ "dates": "",
+ "route": [],
+ "rates": {"INR": 1},
+ "units": [
+  {"id": "dv", "name": "Divya & Vignesh", "people": ["Divya", "Vignesh"]},
+  {"id": "sr", "name": "Sahana & Ramu", "people": ["Sahana", "Ramu"]},
+  {"id": "srr", "name": "Sriram & Ramya", "people": ["Sriram", "Ramya"]},
+  {"id": "as", "name": "Adith & Sowmya", "people": ["Adith", "Sowmya"]},
+  {"id": "an", "name": "Akshu & Nitin", "people": ["Akshu", "Nitin"]},
+  {"id": "sa", "name": "Sathya", "people": ["Sathya"]}
+ ],
+ "expenses": [],
+ "payments": []
+}
