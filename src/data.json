@@ -10,10 +10,10 @@
  "units": [
   {
    "id": "dv",
-   "name": "Divya & Vignesh",
+   "name": "Divya & Viggy",
    "people": [
     "Divya",
-    "Vignesh"
+    "Viggy"
    ]
   },
   {
@@ -64,7 +64,7 @@
    "sub": "Van & driver",
    "cur": "LKR",
    "amount": 44000,
-   "by": "Vignesh",
+   "by": "Viggy",
    "split": "all"
   },
   {
@@ -100,7 +100,7 @@
    "by": "Ramu",
    "split": [
     "Divya",
-    "Vignesh",
+    "Viggy",
     "Sahana",
     "Ramu",
     "Sriram",
@@ -200,7 +200,7 @@
    "by": "Sathya",
    "split": [
     "Divya",
-    "Vignesh",
+    "Viggy",
     "Sahana",
     "Ramu",
     "Sriram",
@@ -232,7 +232,7 @@
    "sub": "Tips",
    "cur": "LKR",
    "amount": 11000,
-   "by": "Vignesh",
+   "by": "Viggy",
    "split": "all"
   }
  ],
