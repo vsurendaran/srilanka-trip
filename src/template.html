@@ -190,7 +190,7 @@ const IC={overview:'M4 11l8-7 8 7v9h-5v-6H9v6H4z',categories:'M4 4h7v7H4zM13 4h7
 const NAV=[['overview','Overview'],['categories','Categories'],['settle','Settle up'],['groups','Groups'],['expenses','Expenses']];
 app.innerHTML=`<header class="hero">${art}<div class="htext"><h1>Sri Lanka trip expenses</h1>
 <p class="lede">${E.length?`We’ve spent <b>${rs(total)}</b> together so far.`:'No expenses added yet.'} <span class="sub">Updated ${day(D.updated)}${D.dates?'. '+esc(D.dates):''}</span></p>
-${(D.route||[]).length?`<ol class="route">${D.route.map(r=>`<li>${esc(r)}</li>`).join('')}</ol>`:''}${D.sample?'<p class="note">Preview with made-up figures.</p>':''}</div></header>
+${(D.route||[]).length?`<ol class="route">${D.route.map(r=>`<li>${esc(r)}</li>`).join('')}</ol>`:''}${D.sample?'<p class="note">Test run: all expenses here are made up and will be removed before the trip.</p>':''}</div></header>
 <nav class="tabs" aria-label="Main menu">${NAV.map(t=>`<a class="tab" href="#${t[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[t[0]]}"/></svg>${t[1]}</a>`).join('')}</nav><div class="page" id="view"></div>`;
 const $=i=>document.getElementById(i);
 const rows=()=>{const q=F.q.trim().toLowerCase(),d=$('rows').dataset.day,L=E.filter(e=>(d==='all'||e.date===d)&&(!F.cat||e.cat===F.cat)&&(!F.unit||e.s[F.unit])&&(!q||(e.what+' '+e.cat+' '+(e.sub||'')+' '+N[e.by]).toLowerCase().includes(q)));
