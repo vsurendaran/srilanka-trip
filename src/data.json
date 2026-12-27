@@ -77,6 +77,24 @@
    "bills": [
     "bills/2026-12-27-lunch-kumar-mess.jpg"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Madurai airport parking",
+   "cat": "Transport",
+   "sub": "Fuel, tolls & parking",
+   "cur": "INR",
+   "amount": 2100,
+   "by": "Sriram",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya"
+   ],
+   "bills": [
+    "bills/2026-12-27-madurai-airport-parking.jpg"
+   ]
   }
  ],
  "payments": [],
