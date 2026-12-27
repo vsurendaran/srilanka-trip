@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "dates": "",
  "route": [],
  "rates": {
@@ -55,7 +55,27 @@
    ]
   }
  ],
- "expenses": [],
+ "expenses": [
+  {
+   "date": "2026-12-27",
+   "what": "Lunch at Kumar Mess, Madurai",
+   "cat": "Food & drinks",
+   "sub": "Lunch",
+   "cur": "INR",
+   "amount": 6743,
+   "by": "Adith",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ]
+  }
+ ],
  "payments": [],
  "categories": {
   "Food & drinks": [
