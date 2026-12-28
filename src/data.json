@@ -244,6 +244,31 @@
     "Sathya"
    ],
    "note": "LKR at market rate 28 Dec"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Beer from the shop",
+   "cat": "Alcohol",
+   "sub": "Bottles from shops",
+   "cur": "LKR",
+   "amount": 6810,
+   "by": "Adith",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "bills": [
+    "bills/2026-12-28-beer.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [],
