@@ -98,6 +98,17 @@
    ]
   },
   {
+   "date": "2026-12-27",
+   "what": "Waiter tip, Thai restaurant",
+   "cat": "Miscellaneous",
+   "sub": "Tips",
+   "cur": "LKR",
+   "amount": 1000,
+   "by": "Nitin",
+   "split": "all",
+   "note": "LKR at market rate 28 Dec; date assumed"
+  },
+  {
    "date": "2026-12-28",
    "what": "Lunch at Thileni’s, Ahangama",
    "cat": "Food & drinks",
@@ -165,6 +176,74 @@
     "bills/2026-12-28-wijitha-grocery.jpg"
    ],
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Bell boy tip for baggage, Accor hotel",
+   "cat": "Miscellaneous",
+   "sub": "Tips",
+   "cur": "LKR",
+   "amount": 1000,
+   "by": "Nitin",
+   "split": "all",
+   "note": "LKR at market rate 28 Dec; date assumed"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Van, Colombo to Ahangama",
+   "cat": "Transport",
+   "sub": "Van & driver",
+   "cur": "USD",
+   "amount": 145,
+   "inr": 13492,
+   "by": "Viggy",
+   "split": "all",
+   "note": "USD 145 valued at 93.045 INR per USD, same as the Thileni’s cash; split assumed"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Cab driver tips",
+   "cat": "Miscellaneous",
+   "sub": "Tips",
+   "cur": "LKR",
+   "amount": 1500,
+   "by": "Viggy",
+   "split": "all",
+   "note": "LKR at market rate 28 Dec; split assumed"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Taxi, Thileni’s to Haru (Viggy’s part)",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 1000,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Sathya"
+   ],
+   "note": "LKR at market rate 28 Dec"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Taxi, Thileni’s to Haru (Nitin’s part)",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 180,
+   "by": "Nitin",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Sathya"
+   ],
+   "note": "LKR at market rate 28 Dec"
   }
  ],
  "payments": [],
