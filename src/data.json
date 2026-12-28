@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "dates": "",
  "route": [],
  "rates": {
@@ -95,6 +95,47 @@
    "bills": [
     "bills/2026-12-27-madurai-airport-parking.jpg"
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Lunch at Thileni’s, Ahangama",
+   "cat": "Food & drinks",
+   "sub": "Lunch",
+   "cur": "LKR",
+   "amount": 50325,
+   "inr": 14072,
+   "by": "Nitin",
+   "split": "all",
+   "bills": [
+    "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
+   ],
+   "note": "Paid USD 200 cash, valued at 93.045 INR per USD"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Drinks with lunch at Thileni’s",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "cur": "LKR",
+   "amount": 16225,
+   "inr": 4537,
+   "by": "Nitin",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "bills": [
+    "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
+   ],
+   "note": "Paid USD 200 cash, valued at 93.045 INR per USD"
   }
  ],
  "payments": [],
