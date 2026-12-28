@@ -4,7 +4,8 @@
  "dates": "",
  "route": [],
  "rates": {
-  "INR": 1
+  "INR": 1,
+  "LKR": 0.278937
  },
  "units": [
   {
@@ -136,6 +137,34 @@
     "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
    ],
    "note": "Paid USD 200 cash, valued at 93.045 INR per USD"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Groceries, Cargills Food City",
+   "cat": "Food & drinks",
+   "sub": "Water & groceries",
+   "cur": "LKR",
+   "amount": 11301.66,
+   "by": "Adith",
+   "split": "all",
+   "bills": [
+    "bills/2026-12-28-cargills-food-city.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Groceries, Wijitha Grocery",
+   "cat": "Food & drinks",
+   "sub": "Water & groceries",
+   "cur": "LKR",
+   "amount": 4222,
+   "by": "Adith",
+   "split": "all",
+   "bills": [
+    "bills/2026-12-28-wijitha-grocery.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [],
