@@ -68,6 +68,12 @@ select,input{font:inherit;color:inherit;background:#FFFCF7;border:1px solid #DCC
 .pill{display:inline-block;font-size:.78rem;padding:0 8px;border-radius:99px;color:color-mix(in srgb,var(--c) 70%,#000);background:color-mix(in srgb,var(--c) 13%,#fff);border:1px solid color-mix(in srgb,var(--c) 30%,#fff);margin-right:4px}
 .bill{margin-top:6px;border:1px solid #E3B9A6;background:#FBEDE6;color:#8E3415;border-radius:99px;padding:5px 12px;font-size:.82rem}
 dialog{border:0;border-radius:14px;padding:14px;max-width:min(94vw,640px);text-align:right}dialog img{display:block;max-width:100%;max-height:78vh;margin-top:10px}dialog::backdrop{background:rgba(30,20,10,.6)}
+.exp{position:relative}.open{border:0;background:none;padding:0;text-align:left;font-weight:500}.open::after{content:"";position:absolute;inset:0}.exp:hover{background:#FDF6EC}.exp .bill{position:relative;z-index:1}.see{color:var(--accent);font-size:.8rem;margin-top:4px}
+#ev{text-align:left;width:min(94vw,560px);max-height:90vh;overflow:auto;padding:18px;color:var(--ink)}
+.sh{display:flex;justify-content:space-between;gap:10px;align-items:start}.x{flex:none;width:40px;height:40px;border:0;border-radius:50%;background:var(--soft)}
+h3{font-size:.95rem;margin:18px 0 4px}.gs{display:grid;grid-template-columns:10px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.gs i{width:10px;height:10px;border-radius:50%}.gs .n{font-weight:600;font-variant-numeric:tabular-nums}.off{color:var(--mute)}.off i{opacity:.35}.off .n{font-weight:400}
+.why{margin:4px 0 8px}.part{padding:10px 12px;background:#FBF5EC;border-radius:10px;margin-top:8px}.ph2{display:flex;justify-content:space-between;gap:10px}
+@media(max-width:640px){#ev{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:18px 18px 0 0;padding-bottom:28px}}
 .gate{max-width:460px;margin:15vh auto;text-align:center}
 @media(max-width:640px){body{padding-bottom:78px}.tabs{position:fixed;left:0;right:0;bottom:0;top:auto;z-index:5;border-radius:0;background:#FFFCF7;border-top:1px solid #E2D3BC;padding:6px 4px calc(6px + env(safe-area-inset-bottom));gap:0;box-shadow:0 -4px 16px rgba(70,45,20,.1)}.tab{flex:1 1 auto;flex-direction:column;gap:2px;font-size:.74rem;padding:6px 0;border-radius:12px}.tab[aria-current]{background:#F7E6DA;color:#8E3415;font-weight:600}.sky{width:764px;height:140px;margin-left:calc(50% - 440px)}}
 @media(max-width:720px){.tiles{grid-template-columns:1fr 1fr;gap:10px}.tiles .card{padding:12px}}
@@ -75,7 +81,8 @@ dialog{border:0;border-radius:14px;padding:14px;max-width:min(94vw,640px);text-a
 </head>
 <body>
 <main id="app"></main>
-<dialog id="bv"><button class="link" type="button" onclick="this.closest('dialog').close()">Close</button><img alt="Photo of the bill"></dialog>
+<dialog id="ev" aria-label="How this expense is split"></dialog>
+<dialog id="bv" aria-label="Bill"><button class="link" type="button" data-close>Close</button><img alt="Photo of the bill"></dialog>
 <template id="art">
 <svg class="sky" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of Sri Lanka: tea hills, a train on the Nine Arch Bridge, Sigiriya rock, a white stupa, an elephant, palms and stilt fishermen at sea">
 <defs>
@@ -134,10 +141,15 @@ const known=i=>{if(!(i in N))throw Error('Unknown member "'+i+'"');return i};
 const av=(n,c)=>`<span class="av" style="--c:${c}" aria-hidden="true">${esc(n.split(/[\s&]+/).map(w=>w[0]).join('').slice(0,2).toUpperCase())}</span>`;
 const paid={},share={},moved={};M.forEach(m=>paid[m.id]=share[m.id]=moved[m.id]=0);
 const E=D.expenses.map(e=>{const v=e.inr!=null?e.inr:e.amount*D.rates[e.cur];if(!isFinite(v))throw Error('No amount or rate for "'+e.what+'"');
-  let w={};if(e.split==='all')ALL.forEach(n=>w[n]=1);else if(Array.isArray(e.split))e.split.forEach(i=>w[i]=1);else w=e.split;
-  const t=Object.values(w).reduce((a,b)=>a+b,0);if(!t)throw Error('No split for "'+e.what+'"');
-  const s={};for(const i in w)if(w[i]){if(!PU[i])throw Error('Unknown person "'+i+'"');s[PU[i]]=(s[PU[i]]||0)+v*w[i]/t}const by=known(pay(e.by));paid[by]+=v;for(const i in s)share[i]+=s[i];
-  return{...e,by,w,v,s,even:new Set(Object.values(w)).size===1}});
+  const parts=e.parts||[{amount:e.amount,split:e.split}],pt=parts.reduce((a,x)=>a+x.amount,0);
+  if(Math.abs(pt-e.amount)>.01)throw Error('Items do not add up for "'+e.what+'"');
+  const s={},p={},by=known(pay(e.by));let w={};
+  const Q=parts.map(x=>{const q={};if(x.split==='all')ALL.forEach(n=>q[n]=1);else if(Array.isArray(x.split))x.split.forEach(n=>q[n]=1);else Object.assign(q,x.split);
+    const t=Object.values(q).reduce((a,b)=>a+b,0),pv=v*x.amount/pt;if(!t)throw Error('No split for "'+e.what+'"');
+    for(const n in q)if(q[n]){if(!PU[n])throw Error('Unknown person "'+n+'"');const y=pv*q[n]/t;p[n]=(p[n]||0)+y;s[PU[n]]=(s[PU[n]]||0)+y;w[n]=e.parts?1:q[n]}else delete q[n];
+    return{...x,q,t,v:pv,even:new Set(Object.values(q)).size===1}});
+  paid[by]+=v;for(const i in s)share[i]+=s[i];
+  return{...e,by,w,v,s,p,Q,payer:e.by,even:new Set(Object.values(w)).size===1}});
 const P=D.payments||[];P.forEach(p=>{moved[known(p.from)]+=p.inr;moved[known(p.to)]-=p.inr});
 const sum=(L,f)=>L.reduce((a,e)=>a+f(e),0),total=sum(E,e=>e.v),bal={};M.forEach(m=>bal[m.id]=paid[m.id]+moved[m.id]-share[m.id]);
 const U={},uc={},many={};M.forEach(m=>{U[m.name]=bal[m.id];uc[m.name]=col[m.id];many[m.name]=m.people.length>1});
@@ -151,14 +163,26 @@ const ex=n=>n===1?'1 expense':n+' expenses',subOf=e=>e.sub||'Other';
 // rows: [key, value, label]; to(row) = link
 const bars=(R,color,o={})=>{const mx=Math.max(1,...R.map(r=>r[1]));return `<div class="bars">${R.map(r=>{const t=o.to?'a href="'+esc(o.to(r))+'"':'div';return `<${t} class="bar"><span>${esc(r[2]||r[0])}</span><span class="track"><span class="fill" style="width:${r[1]/mx*100}%;background:${color(r[0])}"></span></span><span class="val">${rs(r[1])}${o.tot?`<small>${Math.round(r[1]/o.tot*100)}%</small>`:''}</span><span class="chev">${o.to?'›':''}</span></${o.to?'a':'div'}>`}).join('')||'<p class="empty">Nothing here yet.</p>'}</div>`};
 const status=b=>Math.abs(b)<.5?'<span>Settled</span>':b>0?`<span class="ok">To get ${rs(b)}</span>`:`<span class="bad">To pay ${rs(-b)}</span>`;
+E.forEach((e,i)=>e.i=i);
 const list=(L,m)=>[...new Set(L.map(e=>e.date))].sort().reverse().map(d=>{const X=L.filter(e=>e.date===d),f=e=>m?e.s[m]||0:e.v;
-  return `<div class="day"><span>${day(d)}</span><span>${rs(sum(X,f))}</span></div>`+X.map(e=>{const w=Object.keys(e.w).filter(i=>e.w[i]),x=ALL.filter(n=>!w.includes(n)),sp=!e.even?'shares: '+w.map(i=>i+' '+e.w[i]).join(', '):!x.length?'split by all '+ALL.length:w.length===1?'for '+w[0]:x.length<=3?'split by all except '+x.join(', '):'split by '+w.join(', ');
-  return `<div class="exp"><div>${esc(e.what)}<div class="sub"><span class="pill" style="--c:${cc(e.cat)}">${esc(e.cat)}${e.sub?': '+esc(e.sub):''}</span></div><div class="sub">${esc(N[e.by])} paid, ${esc(sp)}</div>${(e.bills||[]).map((u,i)=>`<button type="button" class="bill" data-bill="${esc(u)}">View bill${e.bills.length>1?' '+(i+1):''}</button>`).join('')}</div><div class="n">${rs(f(e))}<div class="sub">${m?'of '+rs(e.v):e.cur!=='INR'?esc(e.cur)+' '+nf(e.amount):''}</div></div></div>`}).join('')}).join('')||'<p class="empty">No expenses here yet.</p>';
+  return `<div class="day"><span>${day(d)}</span><span>${rs(sum(X,f))}</span></div>`+X.map(e=>{const w=Object.keys(e.w).filter(i=>e.w[i]),x=ALL.filter(n=>!w.includes(n)),sp=e.parts?'split item by item':!e.even?'shares: '+w.map(i=>i+' '+e.w[i]).join(', '):!x.length?'split by all '+ALL.length:w.length===1?'for '+w[0]:x.length<=3?'split by all except '+x.join(', '):'split by '+w.join(', ');
+  return `<div class="exp"><div><button type="button" class="open" data-exp="${e.i}">${esc(e.what)}</button><div class="sub"><span class="pill" style="--c:${cc(e.cat)}">${esc(e.cat)}${e.sub?': '+esc(e.sub):''}</span></div><div class="sub">${esc(N[e.by])} paid, ${esc(sp)}</div>${(e.bills||[]).map((u,i)=>`<button type="button" class="bill" data-bill="${esc(u)}">View bill${e.bills.length>1?' '+(i+1):''}</button>`).join('')}</div><div class="n">${rs(f(e))}<div class="sub">${m?'of '+rs(e.v):e.cur!=='INR'?esc(e.cur)+' '+nf(e.amount):''}</div><div class="see" aria-hidden="true">See split ›</div></div></div>`}).join('')}).join('')||'<p class="empty">No expenses here yet.</p>';
 const tile=(c,l,v,s)=>`<div class="card" style="--c:${c}"><p class="sub">${l}</p><span class="big">${v}</span><p class="sub">${s}</p></div>`;
 const card=(h,p,b)=>`<div class="card"><h2>${h}</h2>${p?`<p class="sub">${p}</p>`:''}${b}</div>`;
 const subs=(base,items,on)=>`<nav class="subs" aria-label="Sub-menu">${items.map(i=>`<a href="#${base}/${i[0]}"${i[0]===on?' aria-current="page"':''}${i[2]?` style="--c:${i[2]}"`:''}>${i[2]?'<i></i>':''}${esc(i[1])}</a>`).join('')}</nav>`;
 const seg=(base,items,on)=>`<nav class="seg" aria-label="View">${items.map(i=>`<a href="#${base}/${i[0]}"${i[0]===on?' aria-current="page"':''}>${i[1]}</a>`).join('')}</nav>`;
 const flow=(a,b,v,n)=>`<div class="pay"><b>${esc(a)}</b><span class="arr" role="img" aria-label="to"><svg viewBox="0 0 28 14" aria-hidden="true"><path d="M1 7h25M20 1l6 6-6 6"/></svg></span><b>${esc(b)}</b><span class="amt">${rs(v)}</span>${n?`<span class="sub">${n}</span>`:''}</div>`;
+const names=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1],num=n=>+n.toFixed(2);
+const detail=e=>{const out=ALL.filter(n=>!e.p[n]);
+  const how=x=>{const n=Object.keys(x.q);return n.length===1?`All for ${esc(n[0])}`:x.even?`${rs(x.v)} ÷ ${n.length} people = <b>${rs(x.v/n.length)} each</b><br>${esc(names(n))}`:`${rs(x.v)} ÷ ${num(x.t)} ${esc(x.unit||'shares')} = <b>${rs(x.v/x.t)} per ${esc((x.unit||'shares').replace(/s$/,''))}</b><br>${n.map(i=>esc(i)+' '+num(x.q[i])).join(', ')}`};
+  return `<div class="sh"><h2>${esc(e.what)}</h2><button type="button" class="x" data-close aria-label="Close">✕</button></div>
+<p class="sub"><span class="pill" style="--c:${cc(e.cat)}">${esc(e.cat)}${e.sub?': '+esc(e.sub):''}</span>${day(e.date)}</p>
+<span class="big">${rs(e.v)}</span><p class="sub">${e.cur!=='INR'?esc(e.cur)+' '+nf(e.amount)+', paid by ':'Paid by '}${esc(N[e.payer]?N[e.payer]:e.payer)}</p>
+<h3>Each group’s share</h3>${M.map(m=>{const v=e.s[m.id],ps=m.people.filter(n=>e.p[n]);return `<div class="gs${v?'':' off'}"><i style="background:${col[m.id]}"></i><div>${esc(m.name)}<div class="sub">${v?(m.people.length>1?m.people.map(n=>esc(n)+' '+(e.p[n]?rs(e.p[n]):'₹0')).join(', '):'1 person'):'Not included'}</div></div><span class="n">${rs(v||0)}</span></div>`}).join('')}
+<h3>How it was split</h3>${e.why?`<p class="why">${esc(e.why)}</p>`:''}${e.Q.map(x=>`<div class="part">${x.what?`<div class="ph2"><b>${esc(x.what)}</b><span>${rs(x.v)}</span></div>`:''}<div class="${x.what?'sub':''}">${how(x)}</div>${x.why?`<div class="sub">${esc(x.why)}</div>`:''}</div>`).join('')}
+${out.length&&!e.parts?`<p class="sub">Not included: ${esc(names(out))}.</p>`:''}
+${e.cur!=='INR'?`<h3>Rupee value</h3><p class="sub">${e.inr==null?`${esc(e.cur)} ${nf(e.amount)} × ₹${D.rates[e.cur]} = ${rs(e.v)}. This uses the market rate, not an actual card charge.`:esc(e.note||e.cur+' '+nf(e.amount)+' = '+rs(e.v))}</p>`:''}
+${(e.bills||[]).map((u,i)=>`<button type="button" class="bill" data-bill="${esc(u)}">View bill${e.bills.length>1?' '+(i+1):''}</button>`).join(' ')}`};
 const pick=(items,v)=>items.some(i=>i[0]===v)?v:items[0][0];
 const dayBars=(L,f)=>bars([...new Set(L.map(e=>e.date))].sort().map(d=>[d,sum(L.filter(e=>e.date===d),f),day(d)]),()=>'#2F8F9D',{to:r=>'#expenses/'+r[0]});
 const F={cat:'',unit:'',q:''};
@@ -205,7 +229,13 @@ function show(){let h=location.hash.slice(1).split('/'),v=V[h[0]]?h[0]:'overview
   const top=$('view').offsetTop-(innerWidth>640?80:12),k=v+'/'+(h[1]||'');
   if(!first)scrollTo(0,k===last?y:Math.min(y,top));first=false;last=k}
 addEventListener('hashchange',show);
-app.addEventListener('click',e=>{const b=e.target.closest('[data-bill]');if(b){$('bv').querySelector('img').src=b.dataset.bill;$('bv').showModal()}});
+const open_=[],openD=d=>{d.showModal();d.scrollTop=0;open_.push(d);history.pushState({d:open_.length},'')};
+addEventListener('popstate',()=>{const n=history.state&&history.state.d||0;while(open_.length>n){const d=open_.pop();if(d.open)d.close()}});
+document.addEventListener('click',e=>{const t=e.target,b=t.closest('[data-bill]'),x=t.closest('[data-exp]');
+  if(b){$('bv').querySelector('img').src=b.dataset.bill;openD($('bv'))}
+  else if(x){$('ev').innerHTML=detail(E[+x.dataset.exp]);openD($('ev'))}
+  else if(t.closest('[data-close]')||t.nodeName==='DIALOG')history.back()});
+['ev','bv'].forEach(i=>{$(i).addEventListener('cancel',e=>{e.preventDefault();history.back()});$(i).addEventListener('close',()=>{const k=open_.indexOf($(i));if(k>=0){open_.splice(k,1);history.back()}})});
 show();
 }catch(err){gate('Something in the trip data needs fixing',esc(err.message))}
 })();

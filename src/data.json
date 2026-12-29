@@ -77,7 +77,8 @@
    ],
    "bills": [
     "bills/2026-12-27-lunch-kumar-mess.jpg"
-   ]
+   ],
+   "why": "Shared equally by those at this lunch. Sahana, Ramu and Sathya were not part of it."
   },
   {
    "date": "2026-12-27",
@@ -95,7 +96,8 @@
    ],
    "bills": [
     "bills/2026-12-27-madurai-airport-parking.jpg"
-   ]
+   ],
+   "why": "Only for Divya, Viggy, Sriram and Ramya."
   },
   {
    "date": "2026-12-27",
@@ -116,7 +118,8 @@
     "Nitin",
     "Sathya"
    ],
-   "note": "LKR at market rate 28 Dec; date assumed"
+   "note": "LKR at market rate 28 Dec; date assumed",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -141,7 +144,8 @@
    "bills": [
     "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
    ],
-   "note": "Paid USD 200 cash, valued at 93.045 INR per USD"
+   "note": "Paid USD 200 cash, valued at 93.045 INR per USD",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -165,7 +169,8 @@
    "bills": [
     "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
    ],
-   "note": "Paid USD 200 cash, valued at 93.045 INR per USD"
+   "note": "Paid USD 200 cash, valued at 93.045 INR per USD",
+   "why": "Shared equally by those who drink alcohol. Sowmya doesn’t. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -189,7 +194,8 @@
    "bills": [
     "bills/2026-12-28-cargills-food-city.jpg"
    ],
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -213,7 +219,8 @@
    "bills": [
     "bills/2026-12-28-wijitha-grocery.jpg"
    ],
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -234,7 +241,8 @@
     "Nitin",
     "Sathya"
    ],
-   "note": "LKR at market rate 28 Dec; date assumed"
+   "note": "LKR at market rate 28 Dec; date assumed",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -256,7 +264,8 @@
     "Nitin",
     "Sathya"
    ],
-   "note": "USD 145 valued at 93.045 INR per USD, same as the Thileni’s cash; split assumed"
+   "note": "USD 145 valued at 93.045 INR per USD, same as the Thileni’s cash; split assumed",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -277,7 +286,8 @@
     "Nitin",
     "Sathya"
    ],
-   "note": "LKR at market rate 28 Dec; split assumed"
+   "note": "LKR at market rate 28 Dec; split assumed",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
    "date": "2026-12-28",
@@ -294,7 +304,8 @@
     "Ramya",
     "Sathya"
    ],
-   "note": "LKR at market rate 28 Dec"
+   "note": "LKR at market rate 28 Dec",
+   "why": "Only for the five who took this taxi."
   },
   {
    "date": "2026-12-28",
@@ -311,7 +322,8 @@
     "Ramya",
     "Sathya"
    ],
-   "note": "LKR at market rate 28 Dec"
+   "note": "LKR at market rate 28 Dec",
+   "why": "Only for the five who took this taxi."
   },
   {
    "date": "2026-12-28",
@@ -332,6 +344,109 @@
    "bills": [
     "bills/2026-12-28-beer.jpg"
    ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "why": "Shared equally by the beer drinkers. Sowmya, Ramya and Nitin don’t drink beer. Sahana and Ramu joined on 29 Dec."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Lunch at Dream Sea Surf Camp",
+   "cat": "Food & drinks",
+   "sub": "Lunch",
+   "cur": "LKR",
+   "amount": 38060.0,
+   "by": "Viggy",
+   "parts": [
+    {
+     "what": "Chicken dishes",
+     "amount": 19800.0,
+     "split": [
+      "Divya",
+      "Viggy",
+      "Sriram",
+      "Ramya",
+      "Adith",
+      "Sowmya",
+      "Akshu",
+      "Nitin",
+      "Sathya"
+     ],
+     "why": "Burgers, grilled chicken, curry and tacos. Ramu is vegetarian."
+    },
+    {
+     "what": "Vegetarian dishes and soft drinks",
+     "amount": 18260.0,
+     "split": [
+      "Divya",
+      "Viggy",
+      "Ramu",
+      "Sriram",
+      "Ramya",
+      "Adith",
+      "Sowmya",
+      "Akshu",
+      "Nitin",
+      "Sathya"
+     ],
+     "why": "Fries, wedges, samosas, spring roll, toast, egg hopper, Sprite and king coconut."
+    }
+   ],
+   "bills": [
+    "bills/2026-12-29-lunch-dream-sea.jpg"
+   ],
+   "why": "Split dish by dish, including the 10% service charge. Sahana didn’t eat or drink.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Drinks with lunch at Dream Sea",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "cur": "LKR",
+   "amount": 30360.0,
+   "by": "Viggy",
+   "parts": [
+    {
+     "what": "19 beers",
+     "amount": 19910.0,
+     "split": {
+      "Ramu": 2.5,
+      "Akshu": 1,
+      "Nitin": 1,
+      "Divya": 2.9,
+      "Viggy": 2.9,
+      "Sriram": 2.9,
+      "Adith": 2.9,
+      "Sathya": 2.9
+     },
+     "unit": "beers",
+     "why": "By beers each person had, at the average price of a Tiger and a Lion."
+    },
+    {
+     "what": "Aperol Spritz",
+     "amount": 4400.0,
+     "split": [
+      "Divya"
+     ]
+    },
+    {
+     "what": "Basil Beauty",
+     "amount": 3300.0,
+     "split": [
+      "Ramya"
+     ]
+    },
+    {
+     "what": "Passion Fruit Sangria",
+     "amount": 2750.0,
+     "split": [
+      "Sathya"
+     ]
+    }
+   ],
+   "bills": [
+    "bills/2026-12-29-lunch-dream-sea.jpg"
+   ],
+   "why": "Split by what each person drank, including the 10% service charge.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
