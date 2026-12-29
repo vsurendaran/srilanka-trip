@@ -105,7 +105,17 @@
    "cur": "LKR",
    "amount": 1000,
    "by": "Nitin",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "note": "LKR at market rate 28 Dec; date assumed"
   },
   {
@@ -117,7 +127,17 @@
    "amount": 50325,
    "inr": 14072,
    "by": "Nitin",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "bills": [
     "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
    ],
@@ -135,8 +155,6 @@
    "split": [
     "Divya",
     "Viggy",
-    "Sahana",
-    "Ramu",
     "Sriram",
     "Ramya",
     "Adith",
@@ -157,7 +175,17 @@
    "cur": "LKR",
    "amount": 11301.66,
    "by": "Adith",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "bills": [
     "bills/2026-12-28-cargills-food-city.jpg"
    ],
@@ -171,7 +199,17 @@
    "cur": "LKR",
    "amount": 4222,
    "by": "Adith",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "bills": [
     "bills/2026-12-28-wijitha-grocery.jpg"
    ],
@@ -185,7 +223,17 @@
    "cur": "LKR",
    "amount": 1000,
    "by": "Nitin",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "note": "LKR at market rate 28 Dec; date assumed"
   },
   {
@@ -197,7 +245,17 @@
    "amount": 145,
    "inr": 13492,
    "by": "Viggy",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "note": "USD 145 valued at 93.045 INR per USD, same as the Thileni’s cash; split assumed"
   },
   {
@@ -208,7 +266,17 @@
    "cur": "LKR",
    "amount": 1500,
    "by": "Viggy",
-   "split": "all",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
    "note": "LKR at market rate 28 Dec; split assumed"
   },
   {
@@ -256,7 +324,6 @@
    "split": [
     "Divya",
     "Viggy",
-    "Ramu",
     "Sriram",
     "Adith",
     "Akshu",
@@ -311,6 +378,7 @@
  },
  "rules": [
   "Common expenses are split equally among 11 adults. Infants have no share.",
+  "Sahana and Ramu joined on the morning of 29 Dec, so earlier expenses are split among the other 9.",
   "Each couple or family pays and settles as one.",
   "Alcohol is recorded separately and split only among those who drink.",
   "Expenses paid before the trip are already settled, so they aren’t included here."
