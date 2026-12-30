@@ -300,11 +300,11 @@
   },
   {
    "date": "2026-12-28",
-   "what": "Cab driver tips",
+   "what": "Tip, Pullman receptionist",
    "cat": "Miscellaneous",
    "sub": "Tips",
    "cur": "LKR",
-   "amount": 1500,
+   "amount": 1000,
    "by": "Viggy",
    "split": [
     "Divya",
@@ -317,7 +317,29 @@
     "Nitin",
     "Sathya"
    ],
-   "note": "LKR at market rate 28 Dec; split assumed",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Tip, Pullman bell boy",
+   "cat": "Miscellaneous",
+   "sub": "Tips",
+   "cur": "LKR",
+   "amount": 500,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
    "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
@@ -707,6 +729,48 @@
    "split": "all",
    "why": "Common expense, shared equally by all 11.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date and currency assumed"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Cab, Wijaya Beach to Sisters Kabalana",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 1800,
+   "by": "Nitin",
+   "split": [
+    "Divya",
+    "Ramya",
+    "Akshu",
+    "Nitin"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed",
+   "why": "Shared by the four who took this cab, per person."
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Tender coconuts, Wijaya Beach",
+   "cat": "Food & drinks",
+   "sub": "Snacks & cafés",
+   "cur": "LKR",
+   "amount": 3000,
+   "by": "Nitin",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed",
+   "why": "Six coconuts at LKR 500 each. Sowmya’s two include one for her little one.",
+   "parts": [
+    {
+     "what": "6 tender coconuts",
+     "amount": 3000,
+     "split": {
+      "Nitin": 1,
+      "Akshu": 1,
+      "Sowmya": 2,
+      "Ramya": 1,
+      "Sahana": 1
+     },
+     "unit": "coconuts"
+    }
+   ]
   }
  ],
  "payments": [
