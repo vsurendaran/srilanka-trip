@@ -673,9 +673,51 @@
    ],
    "why": "Shared by the three who took this cab.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Breakfast",
+   "cat": "Food & drinks",
+   "sub": "Breakfast",
+   "cur": "LKR",
+   "amount": 13500,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "Shared equally by everyone except Sahana and Ramu, who joined later that morning.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Scooter rent, 4 days",
+   "cat": "Transport",
+   "sub": "Scooter rent",
+   "cur": "LKR",
+   "amount": 10000,
+   "by": "Viggy",
+   "split": "all",
+   "why": "Common expense, shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date and currency assumed"
   }
  ],
- "payments": [],
+ "payments": [
+  {
+   "date": "2026-12-30",
+   "from": "dv",
+   "to": "sa",
+   "inr": 5579,
+   "note": "LKR 20,000 cash from Viggy"
+  }
+ ],
  "categories": {
   "Food & drinks": [
    "Breakfast",
