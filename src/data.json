@@ -497,7 +497,7 @@
     "Sathya"
    ],
    "why": "Shared by the six who took this van.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed; read as six people, not whole groups"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   },
   {
    "date": "2026-12-28",
@@ -519,7 +519,7 @@
     "Sathya"
    ],
    "why": "Shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Currency assumed LKR"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   },
   {
    "date": "2026-12-29",
@@ -565,7 +565,7 @@
     "Sathya"
    ],
    "why": "Sahana paid this for Sathya, so it is all Sathya’s share.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Purpose not known; currency assumed LKR"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   },
   {
    "date": "2026-12-30",
@@ -583,19 +583,64 @@
     "Sowmya"
    ],
    "why": "Shared by the five who took this cab.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known. List said Rahul; read as Ramu"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-29",
    "what": "Yaya Cafe",
    "cat": "Food & drinks",
    "sub": "Snacks & cafés",
    "cur": "LKR",
-   "amount": 5555,
+   "amount": 14740,
    "by": "Adith",
-   "split": "all",
-   "why": "Common expense, shared equally by all 11.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed"
+   "why": "Two bills, LKR 5,555 and LKR 9,185. Sahana and Ramu pay for the food they ate, and the other 9 share the rest. Includes the 10% service charge.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "bills": [
+    "bills/2026-12-29-yaya-cafe.jpg"
+   ],
+   "parts": [
+    {
+     "what": "Rice and curry, tofu poke bowl",
+     "amount": 5280,
+     "split": [
+      "Sahana",
+      "Ramu"
+     ],
+     "why": "The food Sahana and Ramu ate."
+    },
+    {
+     "what": "Coffees, teas and Very Berry",
+     "amount": 9460,
+     "split": [
+      "Divya",
+      "Viggy",
+      "Sriram",
+      "Ramya",
+      "Adith",
+      "Sowmya",
+      "Akshu",
+      "Nitin",
+      "Sathya"
+     ],
+     "why": "Everything else on the two bills."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Cab, Colombo airport to Pullman hotel",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 5946,
+   "by": "Divya",
+   "split": [
+    "Viggy",
+    "Akshu",
+    "Sowmya"
+   ],
+   "why": "Shared by the three who took this cab.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [],
