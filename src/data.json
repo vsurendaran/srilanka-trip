@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "dates": "",
  "route": [],
  "rates": {
@@ -170,7 +170,38 @@
     "bills/2026-12-28-lunch-thilenis-ahangama.jpg"
    ],
    "note": "Paid USD 200 cash, valued at 93.045 INR per USD",
-   "why": "Shared equally by those who drink alcohol. Sowmya doesn’t. Sahana and Ramu joined on 29 Dec."
+   "why": "Beers split among those who had beer, other drinks among everyone who drinks. Includes the 10% service charge. Sahana and Ramu joined on 29 Dec.",
+   "parts": [
+    {
+     "what": "7 Lion beers",
+     "amount": 6160,
+     "split": [
+      "Divya",
+      "Viggy",
+      "Sriram",
+      "Adith",
+      "Akshu",
+      "Nitin",
+      "Sathya"
+     ],
+     "why": "Ramya didn’t have beer. Sowmya doesn’t drink alcohol."
+    },
+    {
+     "what": "Ciders, margarita and Skinny Colada",
+     "amount": 10065,
+     "split": [
+      "Divya",
+      "Viggy",
+      "Sriram",
+      "Ramya",
+      "Adith",
+      "Akshu",
+      "Nitin",
+      "Sathya"
+     ],
+     "why": "Sowmya doesn’t drink alcohol."
+    }
+   ]
   },
   {
    "date": "2026-12-28",
@@ -448,6 +479,123 @@
    ],
    "why": "Split by what each person drank, including the 10% service charge.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "Van, Colombo to Pullman hotel",
+   "cat": "Transport",
+   "sub": "Van & driver",
+   "cur": "LKR",
+   "amount": 8400,
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "Shared by the six who took this van.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed; read as six people, not whole groups"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Dinner at the villa",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 26174,
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "Shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Currency assumed LKR"
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Dinner at Veda",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 28700,
+   "by": "Ramu",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya",
+    "Sathya"
+   ],
+   "why": "Shared equally by those at this dinner. Akshu & Nitin and Adith & Sowmya were not part of it.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Cab",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 8200,
+   "by": "Ramu",
+   "split": "all",
+   "why": "Common expense, shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known."
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Paid for Sathya by Sahana",
+   "cat": "Miscellaneous",
+   "sub": "Other",
+   "cur": "LKR",
+   "amount": 2950,
+   "by": "Sahana",
+   "split": [
+    "Sathya"
+   ],
+   "why": "Sahana paid this for Sathya, so it is all Sathya’s share.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Purpose not known; currency assumed LKR"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Cab",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 3950,
+   "by": "Sahana",
+   "split": [
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Adith",
+    "Sowmya"
+   ],
+   "why": "Shared by the five who took this cab.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. List said Rahul; read as Ramu"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Yaya Cafe",
+   "cat": "Food & drinks",
+   "sub": "Snacks & cafés",
+   "cur": "LKR",
+   "amount": 5555,
+   "by": "Adith",
+   "split": "all",
+   "why": "Common expense, shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed"
   }
  ],
  "payments": [],
