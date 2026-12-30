@@ -771,6 +771,27 @@
      "unit": "coconuts"
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Cab to Maouri’s",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 3785,
+   "by": "Adith",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ],
+   "why": "Shared per person by everyone except Sathya, Sahana and Ramu.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
