@@ -569,11 +569,11 @@
   },
   {
    "date": "2026-12-30",
-   "what": "Cab",
+   "what": "Cab to Turtle Beach",
    "cat": "Transport",
    "sub": "Tuk-tuk & taxi",
    "cur": "LKR",
-   "amount": 3950,
+   "amount": 3800,
    "by": "Sahana",
    "split": [
     "Sahana",
@@ -587,17 +587,42 @@
   },
   {
    "date": "2026-12-29",
-   "what": "Yaya Cafe",
    "cat": "Food & drinks",
    "sub": "Snacks & cafés",
    "cur": "LKR",
-   "amount": 14740,
-   "by": "Adith",
-   "why": "Two bills, LKR 5,555 and LKR 9,185. Sahana and Ramu pay for the food they ate, and the other 9 share the rest. Includes the 10% service charge.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known",
-   "bills": [
-    "bills/2026-12-29-yaya-cafe.jpg"
+   "what": "Yaya Cafe, coffees and tea",
+   "amount": 5555,
+   "by": "Adith",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
    ],
+   "bills": [
+    "bills/2026-12-29-yaya-cafe-5555.jpg"
+   ],
+   "why": "Shared equally by the 9 who had these. Sahana and Ramu are left out; theirs is on the other Yaya bill."
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "Food & drinks",
+   "sub": "Snacks & cafés",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Yaya Cafe, food and drinks",
+   "amount": 9185,
+   "by": "Ramu",
+   "bills": [
+    "bills/2026-12-29-yaya-cafe-9185.jpg"
+   ],
+   "why": "Split by who had what, including the 10% service charge.",
    "parts": [
     {
      "what": "Rice and curry, tofu poke bowl",
@@ -609,8 +634,15 @@
      "why": "The food Sahana and Ramu ate."
     },
     {
-     "what": "Coffees, teas and Very Berry",
-     "amount": 9460,
+     "what": "Very Berry",
+     "amount": 1980,
+     "split": [
+      "Sahana"
+     ]
+    },
+    {
+     "what": "Iced Booster Tea, Peach Tea",
+     "amount": 1925,
      "split": [
       "Divya",
       "Viggy",
@@ -622,7 +654,7 @@
       "Nitin",
       "Sathya"
      ],
-     "why": "Everything else on the two bills."
+     "why": "Shared by everyone else."
     }
    ]
   },
