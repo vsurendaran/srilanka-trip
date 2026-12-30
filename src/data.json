@@ -504,11 +504,11 @@
   },
   {
    "date": "2026-12-27",
-   "what": "Van, Colombo to Pullman hotel",
+   "what": "Van, Colombo airport to Pullman hotel",
    "cat": "Transport",
    "sub": "Van & driver",
    "cur": "LKR",
-   "amount": 8400,
+   "amount": 8401.09,
    "by": "Divya",
    "split": [
     "Divya",
@@ -519,7 +519,10 @@
     "Sathya"
    ],
    "why": "Shared by the six who took this van.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "bills": [
+    "bills/2026-12-27-van-airport-pullman.jpg"
+   ]
   },
   {
    "date": "2026-12-28",
@@ -792,6 +795,31 @@
    ],
    "why": "Shared per person by everyone except Sathya, Sahana and Ramu.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "Dessert delivery",
+   "cat": "Food & drinks",
+   "sub": "Dessert",
+   "cur": "LKR",
+   "amount": 13449,
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "bills": [
+    "bills/2026-12-28-dessert.jpg"
+   ],
+   "why": "Shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Payer read from the same phone as the van receipt"
   }
  ],
  "payments": [
