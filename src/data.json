@@ -777,7 +777,7 @@
   },
   {
    "date": "2026-12-30",
-   "what": "Cab to Maouri’s",
+   "what": "Cab to Manori’s",
    "cat": "Transport",
    "sub": "Tuk-tuk & taxi",
    "cur": "LKR",
@@ -820,6 +820,30 @@
    ],
    "why": "Shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known. Payer read from the same phone as the van receipt"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Lunch at Manori’s Kitchen",
+   "cat": "Food & drinks",
+   "sub": "Lunch",
+   "cur": "LKR",
+   "amount": 26916,
+   "by": "Adith",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ],
+   "bills": [
+    "bills/2026-12-30-lunch-manoris.jpg"
+   ],
+   "why": "Bill of LKR 25,616 plus LKR 1,300 card charges, shared equally by everyone except Sathya, Sahana and Ramu.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. 25,616 already looks like 24,750 + 3.5%"
   }
  ],
  "payments": [
