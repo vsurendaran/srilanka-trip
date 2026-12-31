@@ -295,7 +295,7 @@
     "Nitin",
     "Sathya"
    ],
-   "note": "USD 145 valued at 93.045 INR per USD, same as the Thileni’s cash; split assumed",
+   "note": "USD 145 valued at 93.045 INR per USD",
    "why": "Common expense, shared equally by everyone on the trip that day. Sahana and Ramu joined on 29 Dec."
   },
   {
@@ -465,14 +465,14 @@
       "Ramu": 2.5,
       "Akshu": 1,
       "Nitin": 1,
-      "Divya": 2.9,
-      "Viggy": 2.9,
-      "Sriram": 2.9,
-      "Adith": 2.9,
-      "Sathya": 2.9
+      "Divya": 1,
+      "Sathya": 1,
+      "Viggy": 4.166666666666667,
+      "Sriram": 4.166666666666667,
+      "Adith": 4.166666666666667
      },
      "unit": "beers",
-     "why": "By beers each person had, at the average price of a Tiger and a Lion."
+     "why": "By beers each person had, at the average price of a Tiger and a Lion. Viggy, Sriram and Adith share the remaining 12.5."
     },
     {
      "what": "Aperol Spritz",
@@ -668,18 +668,8 @@
     {
      "what": "Iced Booster Tea, Peach Tea",
      "amount": 1925,
-     "split": [
-      "Divya",
-      "Viggy",
-      "Sriram",
-      "Ramya",
-      "Adith",
-      "Sowmya",
-      "Akshu",
-      "Nitin",
-      "Sathya"
-     ],
-     "why": "Shared by everyone else."
+     "split": "all",
+     "why": "Shared by all 11."
     }
    ]
   },
@@ -843,7 +833,7 @@
     "bills/2026-12-30-lunch-manoris.jpg"
    ],
    "why": "Bill of LKR 25,616 plus LKR 1,300 card charges, shared equally by everyone except Sathya, Sahana and Ramu.",
-   "note": "LKR at market rate 28 Dec; replace with actual charge if known. 25,616 already looks like 24,750 + 3.5%"
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   },
   {
    "date": "2026-12-30",
