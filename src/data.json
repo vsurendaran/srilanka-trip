@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "dates": "",
  "route": [],
  "rates": {
@@ -1002,7 +1002,6 @@
    "split": [
     "Divya",
     "Viggy",
-    "Sahana",
     "Ramu",
     "Sriram",
     "Ramya",
@@ -1016,7 +1015,7 @@
    "cat": "Alcohol",
    "sub": "Restaurants & bars",
    "amount": 11000,
-   "why": "Four cocktails, shared equally by the seven at this dinner. Includes the 10% service charge."
+   "why": "Four cocktails, shared equally by six of the seven at this dinner. Sahana doesn’t drink alcohol. Includes the 10% service charge."
   }
  ],
  "payments": [
