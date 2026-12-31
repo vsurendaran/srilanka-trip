@@ -956,6 +956,21 @@
    "split": "all",
    "why": "Common expense, shared equally by all 11, the same as the scooter rent.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known. Split assumed same as rent"
+  },
+  {
+   "date": "2026-12-31",
+   "what": "Breakfast at Veda Cafe",
+   "cat": "Food & drinks",
+   "sub": "Breakfast",
+   "cur": "LKR",
+   "amount": 27400,
+   "by": "Adith",
+   "split": "all",
+   "bills": [
+    "bills/2026-12-31-breakfast-veda.jpg"
+   ],
+   "why": "Common expense, shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Split among all assumed"
   }
  ],
  "payments": [
