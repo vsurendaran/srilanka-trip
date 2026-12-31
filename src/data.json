@@ -903,6 +903,57 @@
    "split": "all",
    "why": "Dinner cost LKR 26,000: Ramu paid 21,000, Adith 4,000 and Viggy 1,000. Shared equally by all 11.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Van, Manori’s to the villa",
+   "cat": "Transport",
+   "sub": "Van & driver",
+   "cur": "LKR",
+   "amount": 3755,
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ],
+   "why": "Shared per person by the eight who took this van.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-29",
+   "what": "Postcard at Veda",
+   "cat": "Shopping",
+   "sub": "Souvenirs",
+   "cur": "LKR",
+   "amount": 700,
+   "by": "Sahana",
+   "split": [
+    "Sriram"
+   ],
+   "why": "Sahana paid this for Sriram, so it is all Sriram’s share.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date taken from the Veda dinner"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Auto, Lankan Taste to Piccadilly",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "amount": 500,
+   "by": "Sahana",
+   "split": [
+    "Ramya",
+    "Sriram",
+    "Sahana"
+   ],
+   "why": "Shared per person by the three who took this auto.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
