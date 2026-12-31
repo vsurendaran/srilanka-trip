@@ -954,6 +954,18 @@
    ],
    "why": "Shared per person by the three who took this auto.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Scooter fuel",
+   "cat": "Transport",
+   "sub": "Fuel, tolls & parking",
+   "cur": "LKR",
+   "amount": 1500,
+   "by": "Viggy",
+   "split": "all",
+   "why": "Common expense, shared equally by all 11, the same as the scooter rent.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Split assumed same as rent"
   }
  ],
  "payments": [
