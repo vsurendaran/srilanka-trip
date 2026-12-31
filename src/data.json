@@ -867,6 +867,42 @@
    ],
    "why": "Shared equally by the seven at this breakfast.",
    "note": "LKR cash at market rate 28 Dec; replace with actual rate if known"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Dinner at Lankan Taste (Ramu’s part)",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 21000,
+   "by": "Ramu",
+   "split": "all",
+   "why": "Dinner cost LKR 26,000: Ramu paid 21,000, Adith 4,000 and Viggy 1,000. Shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Dinner at Lankan Taste (Adith’s part)",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 4000,
+   "by": "Adith",
+   "split": "all",
+   "why": "Dinner cost LKR 26,000: Ramu paid 21,000, Adith 4,000 and Viggy 1,000. Shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Dinner at Lankan Taste (Viggy’s part)",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 1000,
+   "by": "Viggy",
+   "split": "all",
+   "why": "Dinner cost LKR 26,000: Ramu paid 21,000, Adith 4,000 and Viggy 1,000. Shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
