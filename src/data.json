@@ -971,6 +971,52 @@
    ],
    "why": "Common expense, shared equally by all 11.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known. Split among all assumed"
+  },
+  {
+   "date": "2026-12-31",
+   "cur": "LKR",
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya",
+    "Sathya"
+   ],
+   "bills": [
+    "bills/2026-12-31-dinner-after-surf.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Dinner at After Surf",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "amount": 23265,
+   "why": "Shared equally by the seven at this dinner. Includes the 10% service charge."
+  },
+  {
+   "date": "2026-12-31",
+   "cur": "LKR",
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya",
+    "Sathya"
+   ],
+   "bills": [
+    "bills/2026-12-31-dinner-after-surf.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Cocktails with dinner at After Surf",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "amount": 11000,
+   "why": "Four cocktails, shared equally by the seven at this dinner. Includes the 10% service charge."
   }
  ],
  "payments": [
