@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "dates": "",
  "route": [],
  "rates": {
@@ -844,6 +844,29 @@
    ],
    "why": "Bill of LKR 25,616 plus LKR 1,300 card charges, shared equally by everyone except Sathya, Sahana and Ramu.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known. 25,616 already looks like 24,750 + 3.5%"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Breakfast at Sisters Kabalana",
+   "cat": "Food & drinks",
+   "sub": "Breakfast",
+   "cur": "LKR",
+   "amount": 26325,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ],
+   "bills": [
+    "bills/2026-12-30-breakfast-sisters-kabalana.jpg"
+   ],
+   "why": "Shared equally by the seven at this breakfast.",
+   "note": "LKR cash at market rate 28 Dec; replace with actual rate if known"
   }
  ],
  "payments": [
