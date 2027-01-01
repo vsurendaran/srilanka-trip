@@ -1323,6 +1323,23 @@
    "bills": [
     "bills/2027-01-01-maru-galle-fort.jpg"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Breakfast at Veda Cafe",
+   "cat": "Food & drinks",
+   "sub": "Breakfast",
+   "cur": "LKR",
+   "amount": 18500,
+   "by": "Ramu",
+   "split": [
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Sathya"
+   ],
+   "why": "Shared equally by the 4 who ate here.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
