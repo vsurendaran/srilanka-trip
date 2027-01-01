@@ -1340,6 +1340,21 @@
    ],
    "why": "Shared equally by the 4 who ate here.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2026-12-31",
+   "what": "Van for the day, villa to Mirissa and Ahangama",
+   "cat": "Transport",
+   "sub": "Van & driver",
+   "cur": "LKR",
+   "amount": 40565.63,
+   "by": "Divya",
+   "split": "all",
+   "why": "Shared equally by all 11.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "bills": [
+    "bills/2026-12-31-van-mirissa-ahangama.jpg"
+   ]
   }
  ],
  "payments": [
