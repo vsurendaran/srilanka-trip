@@ -1505,6 +1505,22 @@
     "Ramya"
    ],
    "why": "Shared equally by the 3 who had coffee."
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Beer at Ivy, Galle",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "cur": "LKR",
+   "amount": 3000,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Adith"
+   ],
+   "why": "Shared equally by the 3 who had beer.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
