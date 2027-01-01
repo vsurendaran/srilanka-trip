@@ -1409,6 +1409,102 @@
     "Nitin"
    ],
    "why": "Shared equally by the 4 who had ice cream."
+  },
+  {
+   "date": "2027-01-01",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Lunch at The Merchant, Galle Fort",
+   "cat": "Food & drinks",
+   "sub": "Lunch",
+   "amount": 40920,
+   "by": "Adith",
+   "bills": [
+    "bills/2027-01-01-lunch-merchant-galle.jpg"
+   ],
+   "parts": [
+    {
+     "what": "Prawn and pesto pizza",
+     "amount": 6160,
+     "split": [
+      "Akshu",
+      "Nitin"
+     ],
+     "why": "Akshu and Nitin had only this and a hot chocolate."
+    },
+    {
+     "what": "Hot chocolate",
+     "amount": 1320,
+     "split": [
+      "Akshu",
+      "Nitin"
+     ]
+    },
+    {
+     "what": "Hot chocolate",
+     "amount": 1320,
+     "split": [
+      "Sowmya"
+     ]
+    },
+    {
+     "what": "King coconut",
+     "amount": 990,
+     "split": [
+      "Ramya"
+     ]
+    },
+    {
+     "what": "Margherita pizza, beef stew, thali, biryani, garlic prawns, chicken thigh and hummus",
+     "amount": 31130,
+     "split": [
+      "Divya",
+      "Viggy",
+      "Sriram",
+      "Ramya",
+      "Adith",
+      "Sowmya"
+     ],
+     "why": "Shared equally by the other 6 who ate."
+    }
+   ],
+   "why": "Split by what each person had. Sahana, Ramu and Sathya did not eat. Prices include tax and service."
+  },
+  {
+   "date": "2027-01-01",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Beer with lunch at The Merchant",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "amount": 6270,
+   "by": "Adith",
+   "bills": [
+    "bills/2027-01-01-lunch-merchant-galle.jpg"
+   ],
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Adith"
+   ],
+   "why": "3 beers (Heineken, Tiger and Lion), shared equally by the 4 who drank."
+  },
+  {
+   "date": "2027-01-01",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Coffee, Galle",
+   "cat": "Food & drinks",
+   "sub": "Snacks & cafés",
+   "amount": 5000,
+   "by": "Sahana",
+   "split": [
+    "Sahana",
+    "Sriram",
+    "Ramya"
+   ],
+   "why": "Shared equally by the 3 who had coffee."
   }
  ],
  "payments": [
