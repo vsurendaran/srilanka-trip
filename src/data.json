@@ -1204,6 +1204,13 @@
    "to": "sa",
    "inr": 5579,
    "note": "LKR 20,000 cash from Viggy"
+  },
+  {
+   "date": "2027-01-01",
+   "from": "dv",
+   "to": "srr",
+   "inr": 2789,
+   "note": "LKR 10,000 cash from Viggy"
   }
  ],
  "categories": {
