@@ -1275,6 +1275,32 @@
    "bills": [
     "bills/2027-01-01-tap-house-galle.jpg"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Dinner at Pedlar’s Inn Cafe, Galle",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 36391,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Ramu",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "Shared equally by everyone except Sahana, who did not eat. Includes 18% VAT.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "bills": [
+    "bills/2027-01-01-dinner-pedlars-inn-galle.jpg"
+   ]
   }
  ],
  "payments": [
