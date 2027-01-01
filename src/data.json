@@ -1231,6 +1231,50 @@
    ],
    "why": "Shared equally by the 4 people in this cab.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Drinks at Tap House by Trio, Galle",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "cur": "LKR",
+   "amount": 9625,
+   "by": "Viggy",
+   "parts": [
+    {
+     "what": "Hela Ginger Twist",
+     "amount": 2310,
+     "split": [
+      "Viggy"
+     ]
+    },
+    {
+     "what": "South Side",
+     "amount": 2585,
+     "split": [
+      "Ramya"
+     ]
+    },
+    {
+     "what": "Arrack Love",
+     "amount": 2860,
+     "split": [
+      "Divya"
+     ]
+    },
+    {
+     "what": "Lionella Valley White pint",
+     "amount": 1870,
+     "split": [
+      "Sriram"
+     ]
+    }
+   ],
+   "why": "Each person pays for what they drank. Includes the 10% service charge.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "bills": [
+    "bills/2027-01-01-tap-house-galle.jpg"
+   ]
   }
  ],
  "payments": [
