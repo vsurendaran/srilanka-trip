@@ -1133,6 +1133,68 @@
     "Sathya"
    ],
    "why": "5 Lion beers, shared equally by everyone except Sowmya, Ramya and Sahana. Includes the 10% service charge."
+  },
+  {
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known. Date assumed",
+   "date": "2026-12-31",
+   "what": "Coffee Shop, Mirissa",
+   "cat": "Food & drinks",
+   "sub": "Snacks & cafés",
+   "amount": 2950,
+   "by": "Sathya",
+   "parts": [
+    {
+     "what": "Sathya’s order",
+     "amount": 1245,
+     "split": [
+      "Sathya"
+     ]
+    },
+    {
+     "what": "Akshu’s order",
+     "amount": 440,
+     "split": [
+      "Akshu"
+     ]
+    },
+    {
+     "what": "Ramu’s order",
+     "amount": 1265,
+     "split": [
+      "Ramu"
+     ]
+    }
+   ],
+   "why": "Each person pays for what they had."
+  },
+  {
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "date": "2026-12-30",
+   "what": "Dialog data for Sathya (paid by Ramya)",
+   "cat": "Miscellaneous",
+   "sub": "SIM & internet",
+   "amount": 159,
+   "by": "Ramya",
+   "split": [
+    "Sathya"
+   ],
+   "why": "Ramya paid this for Sathya, so it is all Sathya’s share."
+  },
+  {
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "date": "2026-12-31",
+   "what": "Dialog data for Sathya (paid by Ramu)",
+   "cat": "Miscellaneous",
+   "sub": "SIM & internet",
+   "amount": 159,
+   "by": "Ramu",
+   "split": [
+    "Sathya"
+   ],
+   "why": "Ramu paid this for Sathya, so it is all Sathya’s share."
   }
  ],
  "payments": [
