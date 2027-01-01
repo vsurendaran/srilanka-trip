@@ -1016,6 +1016,84 @@
    "sub": "Restaurants & bars",
    "amount": 11000,
    "why": "Four cocktails, shared equally by six of the seven at this dinner. Sahana doesn’t drink alcohol. Includes the 10% service charge."
+  },
+  {
+   "date": "2026-12-31",
+   "cur": "LKR",
+   "by": "Adith",
+   "bills": [
+    "bills/2026-12-31-t1-bar.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Drinks at T1 Bar",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "amount": 9650,
+   "parts": [
+    {
+     "what": "Somersby Apple cider",
+     "amount": 1500,
+     "split": [
+      "Akshu"
+     ]
+    },
+    {
+     "what": "Lion mug",
+     "amount": 1350,
+     "split": [
+      "Adith"
+     ]
+    },
+    {
+     "what": "Jaggery stout",
+     "amount": 1900,
+     "split": [
+      "Sriram"
+     ]
+    },
+    {
+     "what": "2 Lion Ice",
+     "amount": 1600,
+     "split": [
+      "Viggy",
+      "Sathya"
+     ],
+     "why": "Sathya’s was not on the bill, so it is added at the same LKR 800."
+    },
+    {
+     "what": "Amber ale",
+     "amount": 1800,
+     "split": [
+      "Ramu"
+     ]
+    },
+    {
+     "what": "Somersby Mango & Lime",
+     "amount": 1500,
+     "split": [
+      "Ramya"
+     ]
+    }
+   ],
+   "why": "Each person pays for what they drank."
+  },
+  {
+   "date": "2026-12-31",
+   "cur": "LKR",
+   "by": "Adith",
+   "bills": [
+    "bills/2026-12-31-t1-bar.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Kids’ shake and Coke at T1 Bar",
+   "cat": "Food & drinks",
+   "sub": "Snacks & cafés",
+   "amount": 1800,
+   "split": [
+    "Adith",
+    "Akshu"
+   ],
+   "why": "For the two families’ kids, half to each family."
   }
  ],
  "payments": [
