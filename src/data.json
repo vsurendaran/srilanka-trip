@@ -1094,6 +1094,45 @@
     "Akshu"
    ],
    "why": "For the two families’ kids, half to each family."
+  },
+  {
+   "date": "2026-12-31",
+   "cur": "LKR",
+   "by": "Nitin",
+   "bills": [
+    "bills/2026-12-31-lunch-beach-inn-mirissa.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Lunch at Beach Inn, Mirissa",
+   "cat": "Food & drinks",
+   "sub": "Lunch",
+   "amount": 36850,
+   "split": "all",
+   "why": "Food and soft drinks, shared equally by all 11. Includes the 10% service charge."
+  },
+  {
+   "date": "2026-12-31",
+   "cur": "LKR",
+   "by": "Nitin",
+   "bills": [
+    "bills/2026-12-31-lunch-beach-inn-mirissa.jpg"
+   ],
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Beer with lunch at Beach Inn",
+   "cat": "Alcohol",
+   "sub": "Restaurants & bars",
+   "amount": 5225,
+   "split": [
+    "Divya",
+    "Viggy",
+    "Ramu",
+    "Sriram",
+    "Adith",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "5 Lion beers, shared equally by everyone except Sowmya, Ramya and Sahana. Includes the 10% service charge."
   }
  ],
  "payments": [
