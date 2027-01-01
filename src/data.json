@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "dates": "",
  "route": [],
  "rates": {
@@ -1355,6 +1355,60 @@
    "bills": [
     "bills/2026-12-31-van-mirissa-ahangama.jpg"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Cab, Pedlar’s Inn to Haru (5 people)",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "amount": 2675,
+   "by": "Nitin",
+   "split": [
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "Shared equally by the 5 people in this cab."
+  },
+  {
+   "date": "2027-01-01",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Cab, Pedlar’s Inn to Haru (6 people)",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "amount": 2700,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya"
+   ],
+   "why": "Shared equally by the 6 people in this cab."
+  },
+  {
+   "date": "2027-01-01",
+   "cur": "LKR",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Ice cream at Pedlar’s Inn",
+   "cat": "Food & drinks",
+   "sub": "Dessert",
+   "amount": 4250,
+   "by": "Nitin",
+   "split": [
+    "Divya",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ],
+   "why": "Shared equally by the 4 who had ice cream."
   }
  ],
  "payments": [
