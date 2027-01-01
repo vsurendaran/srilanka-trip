@@ -1028,7 +1028,7 @@
    "what": "Drinks at T1 Bar",
    "cat": "Alcohol",
    "sub": "Restaurants & bars",
-   "amount": 9650,
+   "amount": 10450,
    "parts": [
     {
      "what": "Somersby Apple cider",
@@ -1052,13 +1052,14 @@
      ]
     },
     {
-     "what": "2 Lion Ice",
-     "amount": 1600,
+     "what": "3 Lion Ice",
+     "amount": 2400,
      "split": [
+      "Divya",
       "Viggy",
       "Sathya"
      ],
-     "why": "Sathya’s was not on the bill, so it is added at the same LKR 800."
+     "why": "One is on the bill. Adith paid for Sathya’s and Divya’s separately, so they are added at the same LKR 800 each."
     },
     {
      "what": "Amber ale",
