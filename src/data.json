@@ -1193,6 +1193,43 @@
     "Sathya"
    ],
    "why": "Ramu paid this for Sathya, so it is all Sathya’s share."
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "what": "Cab from the villa to Galle (7 people)",
+   "amount": 3000,
+   "by": "Divya",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "Shared equally by the 7 people in this cab.",
+   "note": "Cash. LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2027-01-01",
+   "cat": "Transport",
+   "sub": "Tuk-tuk & taxi",
+   "cur": "LKR",
+   "what": "Cab from the villa to Galle Fort (4 people)",
+   "amount": 2882,
+   "by": "Ramya",
+   "split": [
+    "Sahana",
+    "Ramu",
+    "Sriram",
+    "Ramya"
+   ],
+   "why": "Shared equally by the 4 people in this cab.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
