@@ -1301,6 +1301,28 @@
    "bills": [
     "bills/2027-01-01-dinner-pedlars-inn-galle.jpg"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "what": "Dinner at Maru, Galle Fort",
+   "cat": "Food & drinks",
+   "sub": "Dinner",
+   "cur": "LKR",
+   "amount": 13530,
+   "by": "Nitin",
+   "split": [
+    "Sahana",
+    "Ramu",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin"
+   ],
+   "why": "Shared equally by the 6 who ate here. Includes the 10% service charge.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "bills": [
+    "bills/2027-01-01-maru-galle-fort.jpg"
+   ]
   }
  ],
  "payments": [
