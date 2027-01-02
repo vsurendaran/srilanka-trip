@@ -1545,6 +1545,28 @@
    "amount": 2000,
    "by": "Adith",
    "why": "Shared equally by all 11."
+  },
+  {
+   "date": "2027-01-02",
+   "what": "Gangaramaya Temple entry, Colombo",
+   "cat": "Activities",
+   "sub": "Entry tickets",
+   "cur": "LKR",
+   "amount": 4500,
+   "by": "Viggy",
+   "split": [
+    "Divya",
+    "Viggy",
+    "Sriram",
+    "Ramya",
+    "Adith",
+    "Sowmya",
+    "Akshu",
+    "Nitin",
+    "Sathya"
+   ],
+   "why": "LKR 500 each for 9 people. Sahana and Ramu did not go.",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known"
   }
  ],
  "payments": [
