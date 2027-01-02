@@ -1521,6 +1521,30 @@
    ],
    "why": "Shared equally by the 3 who had beer.",
    "note": "LKR at market rate 28 Dec; replace with actual charge if known"
+  },
+  {
+   "date": "2027-01-02",
+   "cur": "LKR",
+   "split": "all",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Breakfast",
+   "cat": "Food & drinks",
+   "sub": "Breakfast",
+   "amount": 10000,
+   "by": "Sahana",
+   "why": "Shared equally by all 11."
+  },
+  {
+   "date": "2027-01-02",
+   "cur": "LKR",
+   "split": "all",
+   "note": "LKR at market rate 28 Dec; replace with actual charge if known",
+   "what": "Tip, villa staff",
+   "cat": "Miscellaneous",
+   "sub": "Tips",
+   "amount": 2000,
+   "by": "Adith",
+   "why": "Shared equally by all 11."
   }
  ],
  "payments": [
